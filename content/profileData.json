@@ -1,936 +1,936 @@
 {
-  "general": {
-    "profilePhoto": "/content/media/profilePhoto.jpg",
-    "username": "saumya",
-    "displayName": "Saumya Trivedi",
-    "profession": "Designer",
-    "location": "New Delhi",
-    "pronouns": "She/her",
-    "byline": "Designer in New Delhi, She/her",
-    "website": null,
-    "websiteURL": null,
-    "about": "Hi! I'm a designer based in New Delhi. My design work extends between visual identity, comprehensive branding, print, packaging, and advertising campaigns.",
-    "status": {
-      "text": null,
-      "emoji": null,
-      "timestamp": null
-    },
-    "sectionOrder": [
-      "Projects",
-      "Speaking",
-      "Writing",
-      "Awards",
-      "Features",
-      "Work Experience",
-      "Side Projects",
-      "Exhibitions",
-      "Volunteering",
-      "Education",
-      "Certifications",
-      "Contact",
-      "Teams"
-    ]
+ "general": {
+  "profilePhoto": "/content/media/profilePhoto.jpg",
+  "username": "saumya",
+  "displayName": "Saumya Trivedi",
+  "profession": "Designer",
+  "location": "New Delhi",
+  "pronouns": "She/her",
+  "byline": "Designer in New Delhi, She/her",
+  "website": null,
+  "websiteURL": null,
+  "about": "Hi! I'm a designer based in New Delhi. My design work extends between visual identity, comprehensive branding, print, packaging, and advertising campaigns.",
+  "status": {
+   "text": null,
+   "emoji": null,
+   "timestamp": null
   },
-  "projects": [
-    {
-      "id": "HobbNySaaFw2AknpTIcX",
-      "year": "2024",
-      "heading": "Idaaya",
-      "url": "https://www.instagram.com/idaayaspirits/?hl=en",
-      "collaborators": [],
-      "description": "Visual identity, communication, art direction, and packaging design for Idaaya, a Himalayan Sipping Rum.\n\nMade at The Brewhouse.",
-      "attachments": [
-        {
-          "type": "image",
-          "width": 1080,
-          "height": 1350,
-          "url": "/content/media/Idaaya-1.jpg"
-        },
-        {
-          "type": "video",
-          "width": 2160,
-          "height": 3840,
-          "url": "/content/media/Idaaya-2.mp4"
-        },
-        {
-          "type": "image",
-          "width": 4501,
-          "height": 5626,
-          "url": "/content/media/Idaaya-3.png"
-        },
-        {
-          "type": "image",
-          "width": 704,
-          "height": 786,
-          "url": "/content/media/Idaaya-4.gif"
-        },
-        {
-          "type": "video",
-          "width": 2160,
-          "height": 3840,
-          "url": "/content/media/Idaaya-5.mp4"
-        },
-        {
-          "type": "image",
-          "width": 4501,
-          "height": 5626,
-          "url": "/content/media/Idaaya-6.png"
-        },
-        {
-          "type": "video",
-          "width": 888,
-          "height": 1024,
-          "url": "/content/media/Idaaya-7.mp4"
-        },
-        {
-          "type": "video",
-          "width": 1080,
-          "height": 1920,
-          "url": "/content/media/Idaaya-8.mp4"
-        },
-        {
-          "type": "image",
-          "width": 1080,
-          "height": 1350,
-          "url": "/content/media/Idaaya-9.jpg"
-        }
-      ],
-      "type": "project",
-      "title": "Idaaya",
-      "company": ""
-    },
-    {
-      "id": "Ol4c5HnmmoRnK6Jv8feK",
-      "year": "2024",
-      "heading": "Gift cards",
-      "url": null,
-      "collaborators": [],
-      "description": "Festive gift card design for VegNonVeg.\n\nMade at The Brewhouse.",
-      "attachments": [
-        {
-          "type": "image",
-          "width": 1564,
-          "height": 1116,
-          "url": "/content/media/Gift-cards-1.png"
-        },
-        {
-          "type": "image",
-          "width": 4501,
-          "height": 4497,
-          "url": "/content/media/Gift-cards-2.jpg"
-        },
-        {
-          "type": "image",
-          "width": 4501,
-          "height": 6335,
-          "url": "/content/media/Gift-cards-3.jpg"
-        },
-        {
-          "type": "image",
-          "width": 3000,
-          "height": 2250,
-          "url": "/content/media/Gift-cards-4.gif"
-        }
-      ],
-      "type": "project",
-      "title": "Gift cards",
-      "company": ""
-    },
-    {
-      "id": "d11iWVB6M787KgAJ8hVy",
-      "year": "2024",
-      "heading": "Hyperspace",
-      "url": null,
-      "collaborators": [
-        {
-          "displayName": "Abhilash",
-          "profilePhoto": "/content/collaborators/abhilashbaishya.jpg",
-          "profileURL": "https://read.cv/abhilashbaishya"
-        }
-      ],
-      "description": "Visual Identity and branding for an NFT marketplace.",
-      "attachments": [
-        {
-          "type": "image",
-          "width": 960,
-          "height": 540,
-          "url": "/content/media/Hyperspace-1.gif"
-        },
-        {
-          "type": "image",
-          "width": 2048,
-          "height": 2048,
-          "url": "/content/media/Hyperspace-2.jpg"
-        },
-        {
-          "type": "image",
-          "width": 2048,
-          "height": 2048,
-          "url": "/content/media/Hyperspace-3.jpg"
-        },
-        {
-          "type": "image",
-          "width": 2048,
-          "height": 2048,
-          "url": "/content/media/Hyperspace-4.png"
-        },
-        {
-          "type": "image",
-          "width": 2048,
-          "height": 2048,
-          "url": "/content/media/Hyperspace-5.jpg"
-        },
-        {
-          "type": "image",
-          "width": 2048,
-          "height": 2048,
-          "url": "/content/media/Hyperspace-6.png"
-        }
-      ],
-      "type": "project",
-      "title": "Hyperspace",
-      "company": ""
-    },
-    {
-      "id": "jPrbafuSeSx4kgTn9f0y",
-      "year": "2024",
-      "heading": "Nike Air Max Day",
-      "url": "https://www.instagram.com/vegnonveg/?hl=en",
-      "collaborators": [],
-      "description": "In-store 3D anaglyph graphics for VegNonVeg Bombay, celebrating Nike Air Max Day and the launch of the Air Max DN.\n\nMade at The Brewhouse.",
-      "attachments": [
-        {
-          "type": "image",
-          "width": 1554,
-          "height": 790,
-          "url": "/content/media/Nike-Air-Max-Day-1.png"
-        },
-        {
-          "type": "image",
-          "width": 6000,
-          "height": 4000,
-          "url": "/content/media/Nike-Air-Max-Day-2.jpg"
-        },
-        {
-          "type": "image",
-          "width": 6000,
-          "height": 4000,
-          "url": "/content/media/Nike-Air-Max-Day-3.jpg"
-        },
-        {
-          "type": "image",
-          "width": 6000,
-          "height": 4000,
-          "url": "/content/media/Nike-Air-Max-Day-4.jpg"
-        }
-      ],
-      "type": "project",
-      "title": "Nike Air Max Day",
-      "company": ""
-    },
-    {
-      "id": "uYvmY0TB0RJRwXBnwsDO",
-      "year": "2022",
-      "heading": "Katha Illustrations",
-      "url": null,
-      "collaborators": [],
-      "description": "Logo identity and illustrations for a specialty coffee and artisanal bakehouse, Katha.",
-      "attachments": [
-        {
-          "type": "image",
-          "width": 986,
-          "height": 990,
-          "url": "/content/media/Katha-Illustrations-1.png"
-        },
-        {
-          "type": "image",
-          "width": 1200,
-          "height": 1600,
-          "url": "/content/media/Katha-Illustrations-2.jpg"
-        },
-        {
-          "type": "image",
-          "width": 838,
-          "height": 1108,
-          "url": "/content/media/Katha-Illustrations-3.png"
-        },
-        {
-          "type": "image",
-          "width": 4167,
-          "height": 4168,
-          "url": "/content/media/Katha-Illustrations-4.png"
-        }
-      ],
-      "type": "project",
-      "title": "Katha Illustrations",
-      "company": ""
-    },
-    {
-      "id": "vaBzHo6Sq0YHHMO8PhzU",
-      "year": "2022",
-      "heading": "ISRO (Rebrand)",
-      "url": null,
-      "collaborators": [
-        {
-          "displayName": "Abhilash",
-          "profilePhoto": "/content/collaborators/abhilashbaishya.jpg",
-          "profileURL": "https://read.cv/abhilashbaishya"
-        }
-      ],
-      "description": "New age modern and monochromatic brand identity refresh for Indian Space Research Organisation.",
-      "attachments": [
-        {
-          "type": "image",
-          "width": 2146,
-          "height": 1224,
-          "url": "/content/media/ISRO-Rebrand-1.png"
-        },
-        {
-          "type": "image",
-          "width": 2146,
-          "height": 1000,
-          "url": "/content/media/ISRO-Rebrand-2.png"
-        },
-        {
-          "type": "image",
-          "width": 2146,
-          "height": 1434,
-          "url": "/content/media/ISRO-Rebrand-3.png"
-        },
-        {
-          "type": "image",
-          "width": 2146,
-          "height": 982,
-          "url": "/content/media/ISRO-Rebrand-4.png"
-        },
-        {
-          "type": "image",
-          "width": 2146,
-          "height": 2078,
-          "url": "/content/media/ISRO-Rebrand-5.png"
-        },
-        {
-          "type": "image",
-          "width": 2146,
-          "height": 1389,
-          "url": "/content/media/ISRO-Rebrand-6.png"
-        },
-        {
-          "type": "image",
-          "width": 2151,
-          "height": 1313,
-          "url": "/content/media/ISRO-Rebrand-7.png"
-        }
-      ],
-      "type": "project",
-      "title": "ISRO (Rebrand)",
-      "company": ""
-    },
-    {
-      "id": "hX362Jn8VEegNptJd3np",
-      "year": "2020",
-      "heading": "Fae Beauty",
-      "url": null,
-      "collaborators": [],
-      "description": "Some fun visual campaigns and illustrations for Fae Beauty's digital and print media platforms.",
-      "attachments": [
-        {
-          "type": "video",
-          "width": 720,
-          "height": 720,
-          "url": "/content/media/Fae-Beauty-1.mp4"
-        },
-        {
-          "type": "image",
-          "width": 770,
-          "height": 772,
-          "url": "/content/media/Fae-Beauty-2.png"
-        },
-        {
-          "type": "image",
-          "width": 1232,
-          "height": 1230,
-          "url": "/content/media/Fae-Beauty-3.png"
-        },
-        {
-          "type": "image",
-          "width": 1230,
-          "height": 1226,
-          "url": "/content/media/Fae-Beauty-4.png"
-        },
-        {
-          "type": "image",
-          "width": 782,
-          "height": 782,
-          "url": "/content/media/Fae-Beauty-5.gif"
-        }
-      ],
-      "type": "project",
-      "title": "Fae Beauty",
-      "company": ""
-    }
-  ],
-  "sideProjects": [],
-  "exhibitions": [
-    {
-      "id": "MClD3uPZJ96p58xolnkI",
-      "year": "2020",
-      "heading": "Optikal Asylum at FC Road, Pune",
-      "url": "https://www.skillboxes.com/blog/optikal-asylum-a-kaleidoscope-into-the-alternate-and-independent/",
-      "collaborators": [],
-      "description": "Showcased a selection of my illustrations here",
-      "attachments": [
-        {
-          "type": "image",
-          "width": 820,
-          "height": 1051,
-          "url": "/content/media/Optikal-Asylum-at-FC-Road-Pune-1.jpg"
-        },
-        {
-          "type": "image",
-          "width": 1125,
-          "height": 1114,
-          "url": "/content/media/Optikal-Asylum-at-FC-Road-Pune-2.jpg"
-        },
-        {
-          "type": "image",
-          "width": 1125,
-          "height": 1128,
-          "url": "/content/media/Optikal-Asylum-at-FC-Road-Pune-3.jpg"
-        },
-        {
-          "type": "image",
-          "width": 1125,
-          "height": 1136,
-          "url": "/content/media/Optikal-Asylum-at-FC-Road-Pune-4.jpg"
-        }
-      ],
-      "type": "exhibition",
-      "title": "Optikal Asylum",
-      "venue": "FC Road, Pune",
-      "location": "Maharashtra"
-    }
-  ],
-  "talks": [],
-  "writing": [],
-  "awards": [],
-  "features": [],
-  "workExperience": [
-    {
-      "id": "N3FS45ibjdujk1akUL5Y",
-      "year": "2022 — Now",
-      "heading": "Graphic Designer at The Brewhouse",
-      "url": "https://www.thebrewhouse.in/",
-      "collaborators": [],
-      "description": "At The Brewhouse, I plan, develop and create the visual identity, branding, print and packaging design, and campaign strategy. I collaborate closely with cross-functional teams to conceptualize and execute impactful campaigns.",
-      "attachments": [],
-      "type": "workExperience",
-      "title": "Graphic Designer",
-      "company": "The Brewhouse",
-      "location": "New Delhi"
-    },
-    {
-      "id": "vBQvHwLS8zhi3fnvKgQY",
-      "year": "2021 — 2022",
-      "heading": "Graphic Designer at Nappa Dori",
-      "url": "https://www.instagram.com/nappadori/?hl=en",
-      "collaborators": [],
-      "description": "My role as a Graphic Designer at Nappa Dori included crafting high-quality packaging designs and artwork for merchandise, developing store signage, planning campaign shoots, and managing the brand's visual communication across digital and print platforms.",
-      "attachments": [],
-      "type": "workExperience",
-      "title": "Graphic Designer",
-      "company": "Nappa Dori",
-      "location": "New Delhi"
-    },
-    {
-      "id": "Km39mx9uV95fV4AonTgH",
-      "year": "2020 — 2021",
-      "heading": "Graphic Designer at Fae Beauty",
-      "url": "https://www.instagram.com/faebeautyofficial/?hl=en",
-      "collaborators": [],
-      "description": "Focusing on the brand's visual communication via graphic design mediums like motion design, typography, and illustrations across all digital and print media platforms, along with product packaging design and new campaign ideas.",
-      "attachments": [],
-      "type": "workExperience",
-      "title": "Graphic Designer",
-      "company": "Fae Beauty",
-      "location": "Mumbai"
-    }
-  ],
-  "volunteering": [],
-  "education": [],
-  "certifications": [],
-  "contact": [
-    {
-      "id": "xB5CkAye5yFjorLNT06F",
-      "platform": "Instagram",
-      "handle": "saumya._1",
-      "url": "https://instagram.com/saumya._1"
-    },
-    {
-      "id": "CRneFn3bCqwikLX2kGf8",
-      "platform": "Email",
-      "handle": "smytrvd@gmail.com",
-      "url": "mailto:smytrvd@gmail.com"
-    },
-    {
-      "id": "00Yzh1prhaDu9ClAKni4",
-      "platform": "LinkedIn",
-      "handle": "saumya-trivedi-b59236180/",
-      "url": "https://linkedin.com/in/saumya-trivedi-b59236180/"
-    }
-  ],
-  "allCollections": [
-    {
-      "name": "Projects",
-      "items": [
-        {
-          "id": "HobbNySaaFw2AknpTIcX",
-          "year": "2024",
-          "heading": "Idaaya",
-          "url": "https://www.instagram.com/idaayaspirits/?hl=en",
-          "collaborators": [],
-          "description": "Visual identity, communication, art direction, and packaging design for Idaaya, a Himalayan Sipping Rum.\n\nMade at The Brewhouse.",
-          "attachments": [
-            {
-              "type": "image",
-              "width": 1080,
-              "height": 1350,
-              "url": "/content/media/Idaaya-1.jpg"
-            },
-            {
-              "type": "video",
-              "width": 2160,
-              "height": 3840,
-              "url": "/content/media/Idaaya-2.mp4"
-            },
-            {
-              "type": "image",
-              "width": 4501,
-              "height": 5626,
-              "url": "/content/media/Idaaya-3.png"
-            },
-            {
-              "type": "image",
-              "width": 704,
-              "height": 786,
-              "url": "/content/media/Idaaya-4.gif"
-            },
-            {
-              "type": "video",
-              "width": 2160,
-              "height": 3840,
-              "url": "/content/media/Idaaya-5.mp4"
-            },
-            {
-              "type": "image",
-              "width": 4501,
-              "height": 5626,
-              "url": "/content/media/Idaaya-6.png"
-            },
-            {
-              "type": "video",
-              "width": 888,
-              "height": 1024,
-              "url": "/content/media/Idaaya-7.mp4"
-            },
-            {
-              "type": "video",
-              "width": 1080,
-              "height": 1920,
-              "url": "/content/media/Idaaya-8.mp4"
-            },
-            {
-              "type": "image",
-              "width": 1080,
-              "height": 1350,
-              "url": "/content/media/Idaaya-9.jpg"
-            }
-          ],
-          "type": "project",
-          "title": "Idaaya",
-          "company": ""
-        },
-        {
-          "id": "Ol4c5HnmmoRnK6Jv8feK",
-          "year": "2024",
-          "heading": "Gift cards",
-          "url": null,
-          "collaborators": [],
-          "description": "Festive gift card design for VegNonVeg.\n\nMade at The Brewhouse.",
-          "attachments": [
-            {
-              "type": "image",
-              "width": 1564,
-              "height": 1116,
-              "url": "/content/media/Gift-cards-1.png"
-            },
-            {
-              "type": "image",
-              "width": 4501,
-              "height": 4497,
-              "url": "/content/media/Gift-cards-2.jpg"
-            },
-            {
-              "type": "image",
-              "width": 4501,
-              "height": 6335,
-              "url": "/content/media/Gift-cards-3.jpg"
-            },
-            {
-              "type": "image",
-              "width": 3000,
-              "height": 2250,
-              "url": "/content/media/Gift-cards-4.gif"
-            }
-          ],
-          "type": "project",
-          "title": "Gift cards",
-          "company": ""
-        },
-        {
-          "id": "d11iWVB6M787KgAJ8hVy",
-          "year": "2024",
-          "heading": "Hyperspace",
-          "url": null,
-          "collaborators": [
-            {
-              "displayName": "Abhilash",
-              "profilePhoto": "/content/collaborators/abhilashbaishya.jpg",
-              "profileURL": "https://read.cv/abhilashbaishya"
-            }
-          ],
-          "description": "Visual Identity and branding for an NFT marketplace.",
-          "attachments": [
-            {
-              "type": "image",
-              "width": 960,
-              "height": 540,
-              "url": "/content/media/Hyperspace-1.gif"
-            },
-            {
-              "type": "image",
-              "width": 2048,
-              "height": 2048,
-              "url": "/content/media/Hyperspace-2.jpg"
-            },
-            {
-              "type": "image",
-              "width": 2048,
-              "height": 2048,
-              "url": "/content/media/Hyperspace-3.jpg"
-            },
-            {
-              "type": "image",
-              "width": 2048,
-              "height": 2048,
-              "url": "/content/media/Hyperspace-4.png"
-            },
-            {
-              "type": "image",
-              "width": 2048,
-              "height": 2048,
-              "url": "/content/media/Hyperspace-5.jpg"
-            },
-            {
-              "type": "image",
-              "width": 2048,
-              "height": 2048,
-              "url": "/content/media/Hyperspace-6.png"
-            }
-          ],
-          "type": "project",
-          "title": "Hyperspace",
-          "company": ""
-        },
-        {
-          "id": "jPrbafuSeSx4kgTn9f0y",
-          "year": "2024",
-          "heading": "Nike Air Max Day",
-          "url": "https://www.instagram.com/vegnonveg/?hl=en",
-          "collaborators": [],
-          "description": "In-store 3D anaglyph graphics for VegNonVeg Bombay, celebrating Nike Air Max Day and the launch of the Air Max DN.\n\nMade at The Brewhouse.",
-          "attachments": [
-            {
-              "type": "image",
-              "width": 1554,
-              "height": 790,
-              "url": "/content/media/Nike-Air-Max-Day-1.png"
-            },
-            {
-              "type": "image",
-              "width": 6000,
-              "height": 4000,
-              "url": "/content/media/Nike-Air-Max-Day-2.jpg"
-            },
-            {
-              "type": "image",
-              "width": 6000,
-              "height": 4000,
-              "url": "/content/media/Nike-Air-Max-Day-3.jpg"
-            },
-            {
-              "type": "image",
-              "width": 6000,
-              "height": 4000,
-              "url": "/content/media/Nike-Air-Max-Day-4.jpg"
-            }
-          ],
-          "type": "project",
-          "title": "Nike Air Max Day",
-          "company": ""
-        },
-        {
-          "id": "uYvmY0TB0RJRwXBnwsDO",
-          "year": "2022",
-          "heading": "Katha Illustrations",
-          "url": null,
-          "collaborators": [],
-          "description": "Logo identity and illustrations for a specialty coffee and artisanal bakehouse, Katha.",
-          "attachments": [
-            {
-              "type": "image",
-              "width": 986,
-              "height": 990,
-              "url": "/content/media/Katha-Illustrations-1.png"
-            },
-            {
-              "type": "image",
-              "width": 1200,
-              "height": 1600,
-              "url": "/content/media/Katha-Illustrations-2.jpg"
-            },
-            {
-              "type": "image",
-              "width": 838,
-              "height": 1108,
-              "url": "/content/media/Katha-Illustrations-3.png"
-            },
-            {
-              "type": "image",
-              "width": 4167,
-              "height": 4168,
-              "url": "/content/media/Katha-Illustrations-4.png"
-            }
-          ],
-          "type": "project",
-          "title": "Katha Illustrations",
-          "company": ""
-        },
-        {
-          "id": "vaBzHo6Sq0YHHMO8PhzU",
-          "year": "2022",
-          "heading": "ISRO (Rebrand)",
-          "url": null,
-          "collaborators": [
-            {
-              "displayName": "Abhilash",
-              "profilePhoto": "/content/collaborators/abhilashbaishya.jpg",
-              "profileURL": "https://read.cv/abhilashbaishya"
-            }
-          ],
-          "description": "New age modern and monochromatic brand identity refresh for Indian Space Research Organisation.",
-          "attachments": [
-            {
-              "type": "image",
-              "width": 2146,
-              "height": 1224,
-              "url": "/content/media/ISRO-Rebrand-1.png"
-            },
-            {
-              "type": "image",
-              "width": 2146,
-              "height": 1000,
-              "url": "/content/media/ISRO-Rebrand-2.png"
-            },
-            {
-              "type": "image",
-              "width": 2146,
-              "height": 1434,
-              "url": "/content/media/ISRO-Rebrand-3.png"
-            },
-            {
-              "type": "image",
-              "width": 2146,
-              "height": 982,
-              "url": "/content/media/ISRO-Rebrand-4.png"
-            },
-            {
-              "type": "image",
-              "width": 2146,
-              "height": 2078,
-              "url": "/content/media/ISRO-Rebrand-5.png"
-            },
-            {
-              "type": "image",
-              "width": 2146,
-              "height": 1389,
-              "url": "/content/media/ISRO-Rebrand-6.png"
-            },
-            {
-              "type": "image",
-              "width": 2151,
-              "height": 1313,
-              "url": "/content/media/ISRO-Rebrand-7.png"
-            }
-          ],
-          "type": "project",
-          "title": "ISRO (Rebrand)",
-          "company": ""
-        },
-        {
-          "id": "hX362Jn8VEegNptJd3np",
-          "year": "2020",
-          "heading": "Fae Beauty",
-          "url": null,
-          "collaborators": [],
-          "description": "Some fun visual campaigns and illustrations for Fae Beauty's digital and print media platforms.",
-          "attachments": [
-            {
-              "type": "video",
-              "width": 720,
-              "height": 720,
-              "url": "/content/media/Fae-Beauty-1.mp4"
-            },
-            {
-              "type": "image",
-              "width": 770,
-              "height": 772,
-              "url": "/content/media/Fae-Beauty-2.png"
-            },
-            {
-              "type": "image",
-              "width": 1232,
-              "height": 1230,
-              "url": "/content/media/Fae-Beauty-3.png"
-            },
-            {
-              "type": "image",
-              "width": 1230,
-              "height": 1226,
-              "url": "/content/media/Fae-Beauty-4.png"
-            },
-            {
-              "type": "image",
-              "width": 782,
-              "height": 782,
-              "url": "/content/media/Fae-Beauty-5.gif"
-            }
-          ],
-          "type": "project",
-          "title": "Fae Beauty",
-          "company": ""
-        }
-      ]
-    },
-    {
-      "name": "Work Experience",
-      "items": [
-        {
-          "id": "N3FS45ibjdujk1akUL5Y",
-          "year": "2022 — Now",
-          "heading": "Graphic Designer at The Brewhouse",
-          "url": "https://www.thebrewhouse.in/",
-          "collaborators": [],
-          "description": "At The Brewhouse, I plan, develop and create the visual identity, branding, print and packaging design, and campaign strategy. I collaborate closely with cross-functional teams to conceptualize and execute impactful campaigns.",
-          "attachments": [],
-          "type": "workExperience",
-          "title": "Graphic Designer",
-          "company": "The Brewhouse",
-          "location": "New Delhi"
-        },
-        {
-          "id": "vBQvHwLS8zhi3fnvKgQY",
-          "year": "2021 — 2022",
-          "heading": "Graphic Designer at Nappa Dori",
-          "url": "https://www.instagram.com/nappadori/?hl=en",
-          "collaborators": [],
-          "description": "My role as a Graphic Designer at Nappa Dori included crafting high-quality packaging designs and artwork for merchandise, developing store signage, planning campaign shoots, and managing the brand's visual communication across digital and print platforms.",
-          "attachments": [],
-          "type": "workExperience",
-          "title": "Graphic Designer",
-          "company": "Nappa Dori",
-          "location": "New Delhi"
-        },
-        {
-          "id": "Km39mx9uV95fV4AonTgH",
-          "year": "2020 — 2021",
-          "heading": "Graphic Designer at Fae Beauty",
-          "url": "https://www.instagram.com/faebeautyofficial/?hl=en",
-          "collaborators": [],
-          "description": "Focusing on the brand's visual communication via graphic design mediums like motion design, typography, and illustrations across all digital and print media platforms, along with product packaging design and new campaign ideas.",
-          "attachments": [],
-          "type": "workExperience",
-          "title": "Graphic Designer",
-          "company": "Fae Beauty",
-          "location": "Mumbai"
-        }
-      ]
-    },
-    {
-      "name": "Exhibitions",
-      "items": [
-        {
-          "id": "MClD3uPZJ96p58xolnkI",
-          "year": "2020",
-          "heading": "Optikal Asylum at FC Road, Pune",
-          "url": "https://www.skillboxes.com/blog/optikal-asylum-a-kaleidoscope-into-the-alternate-and-independent/",
-          "collaborators": [],
-          "description": "Showcased a selection of my illustrations here",
-          "attachments": [
-            {
-              "type": "image",
-              "width": 820,
-              "height": 1051,
-              "url": "/content/media/Optikal-Asylum-at-FC-Road-Pune-1.jpg"
-            },
-            {
-              "type": "image",
-              "width": 1125,
-              "height": 1114,
-              "url": "/content/media/Optikal-Asylum-at-FC-Road-Pune-2.jpg"
-            },
-            {
-              "type": "image",
-              "width": 1125,
-              "height": 1128,
-              "url": "/content/media/Optikal-Asylum-at-FC-Road-Pune-3.jpg"
-            },
-            {
-              "type": "image",
-              "width": 1125,
-              "height": 1136,
-              "url": "/content/media/Optikal-Asylum-at-FC-Road-Pune-4.jpg"
-            }
-          ],
-          "type": "exhibition",
-          "title": "Optikal Asylum",
-          "venue": "FC Road, Pune",
-          "location": "Maharashtra"
-        }
-      ]
-    },
-    {
-      "name": "Contact",
-      "items": [
-        {
-          "id": "xB5CkAye5yFjorLNT06F",
-          "platform": "Instagram",
-          "handle": "saumya._1",
-          "url": "https://instagram.com/saumya._1"
-        },
-        {
-          "id": "CRneFn3bCqwikLX2kGf8",
-          "platform": "Email",
-          "handle": "smytrvd@gmail.com",
-          "url": "mailto:smytrvd@gmail.com"
-        },
-        {
-          "id": "00Yzh1prhaDu9ClAKni4",
-          "platform": "LinkedIn",
-          "handle": "saumya-trivedi-b59236180/",
-          "url": "https://linkedin.com/in/saumya-trivedi-b59236180/"
-        }
-      ]
-    }
+  "sectionOrder": [
+   "Projects",
+   "Speaking",
+   "Writing",
+   "Awards",
+   "Features",
+   "Work Experience",
+   "Side Projects",
+   "Exhibitions",
+   "Volunteering",
+   "Education",
+   "Certifications",
+   "Contact",
+   "Teams"
   ]
+ },
+ "projects": [
+  {
+   "id": "HobbNySaaFw2AknpTIcX",
+   "year": "2024",
+   "heading": "Idaaya",
+   "url": "https://www.instagram.com/idaayaspirits/?hl=en",
+   "collaborators": [],
+   "description": "Visual identity, communication, art direction, and packaging design for Idaaya, a Himalayan Sipping Rum.\n\nMade at The Brewhouse.",
+   "attachments": [
+    {
+     "type": "image",
+     "width": 1080,
+     "height": 1350,
+     "url": "/content/media/Idaaya-1.jpg"
+    },
+    {
+     "type": "video",
+     "width": 2160,
+     "height": 3840,
+     "url": "/content/media/Idaaya-2.mp4"
+    },
+    {
+     "type": "image",
+     "width": 1920,
+     "height": 2400,
+     "url": "/content/media/Idaaya-3.png"
+    },
+    {
+     "type": "image",
+     "width": 704,
+     "height": 786,
+     "url": "/content/media/Idaaya-4.gif"
+    },
+    {
+     "type": "video",
+     "width": 2160,
+     "height": 3840,
+     "url": "/content/media/Idaaya-5.mp4"
+    },
+    {
+     "type": "image",
+     "width": 1920,
+     "height": 2400,
+     "url": "/content/media/Idaaya-6.png"
+    },
+    {
+     "type": "video",
+     "width": 888,
+     "height": 1024,
+     "url": "/content/media/Idaaya-7.mp4"
+    },
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1920,
+     "url": "/content/media/Idaaya-8.mp4"
+    },
+    {
+     "type": "image",
+     "width": 1080,
+     "height": 1350,
+     "url": "/content/media/Idaaya-9.jpg"
+    }
+   ],
+   "type": "project",
+   "title": "Idaaya",
+   "company": ""
+  },
+  {
+   "id": "Ol4c5HnmmoRnK6Jv8feK",
+   "year": "2024",
+   "heading": "Gift cards",
+   "url": null,
+   "collaborators": [],
+   "description": "Festive gift card design for VegNonVeg.\n\nMade at The Brewhouse.",
+   "attachments": [
+    {
+     "type": "image",
+     "width": 1564,
+     "height": 1116,
+     "url": "/content/media/Gift-cards-1.png"
+    },
+    {
+     "type": "image",
+     "width": 2400,
+     "height": 2398,
+     "url": "/content/media/Gift-cards-2.jpg"
+    },
+    {
+     "type": "image",
+     "width": 1705,
+     "height": 2400,
+     "url": "/content/media/Gift-cards-3.jpg"
+    },
+    {
+     "type": "image",
+     "width": 3000,
+     "height": 2250,
+     "url": "/content/media/Gift-cards-4.gif"
+    }
+   ],
+   "type": "project",
+   "title": "Gift cards",
+   "company": ""
+  },
+  {
+   "id": "d11iWVB6M787KgAJ8hVy",
+   "year": "2024",
+   "heading": "Hyperspace",
+   "url": null,
+   "collaborators": [
+    {
+     "displayName": "Abhilash",
+     "profilePhoto": "/content/collaborators/abhilashbaishya.jpg",
+     "profileURL": "https://read.cv/abhilashbaishya"
+    }
+   ],
+   "description": "Visual Identity and branding for an NFT marketplace.",
+   "attachments": [
+    {
+     "type": "image",
+     "width": 960,
+     "height": 540,
+     "url": "/content/media/Hyperspace-1.gif"
+    },
+    {
+     "type": "image",
+     "width": 2048,
+     "height": 2048,
+     "url": "/content/media/Hyperspace-2.jpg"
+    },
+    {
+     "type": "image",
+     "width": 2048,
+     "height": 2048,
+     "url": "/content/media/Hyperspace-3.jpg"
+    },
+    {
+     "type": "image",
+     "width": 2048,
+     "height": 2048,
+     "url": "/content/media/Hyperspace-4.png"
+    },
+    {
+     "type": "image",
+     "width": 2048,
+     "height": 2048,
+     "url": "/content/media/Hyperspace-5.jpg"
+    },
+    {
+     "type": "image",
+     "width": 2048,
+     "height": 2048,
+     "url": "/content/media/Hyperspace-6.png"
+    }
+   ],
+   "type": "project",
+   "title": "Hyperspace",
+   "company": ""
+  },
+  {
+   "id": "jPrbafuSeSx4kgTn9f0y",
+   "year": "2024",
+   "heading": "Nike Air Max Day",
+   "url": "https://www.instagram.com/vegnonveg/?hl=en",
+   "collaborators": [],
+   "description": "In-store 3D anaglyph graphics for VegNonVeg Bombay, celebrating Nike Air Max Day and the launch of the Air Max DN.\n\nMade at The Brewhouse.",
+   "attachments": [
+    {
+     "type": "image",
+     "width": 1554,
+     "height": 790,
+     "url": "/content/media/Nike-Air-Max-Day-1.png"
+    },
+    {
+     "type": "image",
+     "width": 2400,
+     "height": 1600,
+     "url": "/content/media/Nike-Air-Max-Day-2.jpg"
+    },
+    {
+     "type": "image",
+     "width": 2400,
+     "height": 1600,
+     "url": "/content/media/Nike-Air-Max-Day-3.jpg"
+    },
+    {
+     "type": "image",
+     "width": 2400,
+     "height": 1600,
+     "url": "/content/media/Nike-Air-Max-Day-4.jpg"
+    }
+   ],
+   "type": "project",
+   "title": "Nike Air Max Day",
+   "company": ""
+  },
+  {
+   "id": "uYvmY0TB0RJRwXBnwsDO",
+   "year": "2022",
+   "heading": "Katha Illustrations",
+   "url": null,
+   "collaborators": [],
+   "description": "Logo identity and illustrations for a specialty coffee and artisanal bakehouse, Katha.",
+   "attachments": [
+    {
+     "type": "image",
+     "width": 986,
+     "height": 990,
+     "url": "/content/media/Katha-Illustrations-1.png"
+    },
+    {
+     "type": "image",
+     "width": 1200,
+     "height": 1600,
+     "url": "/content/media/Katha-Illustrations-2.jpg"
+    },
+    {
+     "type": "image",
+     "width": 838,
+     "height": 1108,
+     "url": "/content/media/Katha-Illustrations-3.png"
+    },
+    {
+     "type": "image",
+     "width": 2399,
+     "height": 2400,
+     "url": "/content/media/Katha-Illustrations-4.png"
+    }
+   ],
+   "type": "project",
+   "title": "Katha Illustrations",
+   "company": ""
+  },
+  {
+   "id": "vaBzHo6Sq0YHHMO8PhzU",
+   "year": "2022",
+   "heading": "ISRO (Rebrand)",
+   "url": null,
+   "collaborators": [
+    {
+     "displayName": "Abhilash",
+     "profilePhoto": "/content/collaborators/abhilashbaishya.jpg",
+     "profileURL": "https://read.cv/abhilashbaishya"
+    }
+   ],
+   "description": "New age modern and monochromatic brand identity refresh for Indian Space Research Organisation.",
+   "attachments": [
+    {
+     "type": "image",
+     "width": 2146,
+     "height": 1224,
+     "url": "/content/media/ISRO-Rebrand-1.png"
+    },
+    {
+     "type": "image",
+     "width": 2146,
+     "height": 1000,
+     "url": "/content/media/ISRO-Rebrand-2.png"
+    },
+    {
+     "type": "image",
+     "width": 2146,
+     "height": 1434,
+     "url": "/content/media/ISRO-Rebrand-3.png"
+    },
+    {
+     "type": "image",
+     "width": 2146,
+     "height": 982,
+     "url": "/content/media/ISRO-Rebrand-4.png"
+    },
+    {
+     "type": "image",
+     "width": 2146,
+     "height": 2078,
+     "url": "/content/media/ISRO-Rebrand-5.png"
+    },
+    {
+     "type": "image",
+     "width": 2146,
+     "height": 1389,
+     "url": "/content/media/ISRO-Rebrand-6.png"
+    },
+    {
+     "type": "image",
+     "width": 2151,
+     "height": 1313,
+     "url": "/content/media/ISRO-Rebrand-7.png"
+    }
+   ],
+   "type": "project",
+   "title": "ISRO (Rebrand)",
+   "company": ""
+  },
+  {
+   "id": "hX362Jn8VEegNptJd3np",
+   "year": "2020",
+   "heading": "Fae Beauty",
+   "url": null,
+   "collaborators": [],
+   "description": "Some fun visual campaigns and illustrations for Fae Beauty's digital and print media platforms.",
+   "attachments": [
+    {
+     "type": "video",
+     "width": 720,
+     "height": 720,
+     "url": "/content/media/Fae-Beauty-1.mp4"
+    },
+    {
+     "type": "image",
+     "width": 770,
+     "height": 772,
+     "url": "/content/media/Fae-Beauty-2.png"
+    },
+    {
+     "type": "image",
+     "width": 1232,
+     "height": 1230,
+     "url": "/content/media/Fae-Beauty-3.png"
+    },
+    {
+     "type": "image",
+     "width": 1230,
+     "height": 1226,
+     "url": "/content/media/Fae-Beauty-4.png"
+    },
+    {
+     "type": "image",
+     "width": 782,
+     "height": 782,
+     "url": "/content/media/Fae-Beauty-5.gif"
+    }
+   ],
+   "type": "project",
+   "title": "Fae Beauty",
+   "company": ""
+  }
+ ],
+ "sideProjects": [],
+ "exhibitions": [
+  {
+   "id": "MClD3uPZJ96p58xolnkI",
+   "year": "2020",
+   "heading": "Optikal Asylum at FC Road, Pune",
+   "url": "https://www.skillboxes.com/blog/optikal-asylum-a-kaleidoscope-into-the-alternate-and-independent/",
+   "collaborators": [],
+   "description": "Showcased a selection of my illustrations here",
+   "attachments": [
+    {
+     "type": "image",
+     "width": 820,
+     "height": 1051,
+     "url": "/content/media/Optikal-Asylum-at-FC-Road-Pune-1.jpg"
+    },
+    {
+     "type": "image",
+     "width": 1125,
+     "height": 1114,
+     "url": "/content/media/Optikal-Asylum-at-FC-Road-Pune-2.jpg"
+    },
+    {
+     "type": "image",
+     "width": 1125,
+     "height": 1128,
+     "url": "/content/media/Optikal-Asylum-at-FC-Road-Pune-3.jpg"
+    },
+    {
+     "type": "image",
+     "width": 1125,
+     "height": 1136,
+     "url": "/content/media/Optikal-Asylum-at-FC-Road-Pune-4.jpg"
+    }
+   ],
+   "type": "exhibition",
+   "title": "Optikal Asylum",
+   "venue": "FC Road, Pune",
+   "location": "Maharashtra"
+  }
+ ],
+ "talks": [],
+ "writing": [],
+ "awards": [],
+ "features": [],
+ "workExperience": [
+  {
+   "id": "N3FS45ibjdujk1akUL5Y",
+   "year": "2022 — Now",
+   "heading": "Graphic Designer at The Brewhouse",
+   "url": "https://www.thebrewhouse.in/",
+   "collaborators": [],
+   "description": "At The Brewhouse, I plan, develop and create the visual identity, branding, print and packaging design, and campaign strategy. I collaborate closely with cross-functional teams to conceptualize and execute impactful campaigns.",
+   "attachments": [],
+   "type": "workExperience",
+   "title": "Graphic Designer",
+   "company": "The Brewhouse",
+   "location": "New Delhi"
+  },
+  {
+   "id": "vBQvHwLS8zhi3fnvKgQY",
+   "year": "2021 — 2022",
+   "heading": "Graphic Designer at Nappa Dori",
+   "url": "https://www.instagram.com/nappadori/?hl=en",
+   "collaborators": [],
+   "description": "My role as a Graphic Designer at Nappa Dori included crafting high-quality packaging designs and artwork for merchandise, developing store signage, planning campaign shoots, and managing the brand's visual communication across digital and print platforms.",
+   "attachments": [],
+   "type": "workExperience",
+   "title": "Graphic Designer",
+   "company": "Nappa Dori",
+   "location": "New Delhi"
+  },
+  {
+   "id": "Km39mx9uV95fV4AonTgH",
+   "year": "2020 — 2021",
+   "heading": "Graphic Designer at Fae Beauty",
+   "url": "https://www.instagram.com/faebeautyofficial/?hl=en",
+   "collaborators": [],
+   "description": "Focusing on the brand's visual communication via graphic design mediums like motion design, typography, and illustrations across all digital and print media platforms, along with product packaging design and new campaign ideas.",
+   "attachments": [],
+   "type": "workExperience",
+   "title": "Graphic Designer",
+   "company": "Fae Beauty",
+   "location": "Mumbai"
+  }
+ ],
+ "volunteering": [],
+ "education": [],
+ "certifications": [],
+ "contact": [
+  {
+   "id": "xB5CkAye5yFjorLNT06F",
+   "platform": "Instagram",
+   "handle": "saumya._1",
+   "url": "https://instagram.com/saumya._1"
+  },
+  {
+   "id": "CRneFn3bCqwikLX2kGf8",
+   "platform": "Email",
+   "handle": "smytrvd@gmail.com",
+   "url": "mailto:smytrvd@gmail.com"
+  },
+  {
+   "id": "00Yzh1prhaDu9ClAKni4",
+   "platform": "LinkedIn",
+   "handle": "saumya-trivedi-b59236180/",
+   "url": "https://linkedin.com/in/saumya-trivedi-b59236180/"
+  }
+ ],
+ "allCollections": [
+  {
+   "name": "Projects",
+   "items": [
+    {
+     "id": "HobbNySaaFw2AknpTIcX",
+     "year": "2024",
+     "heading": "Idaaya",
+     "url": "https://www.instagram.com/idaayaspirits/?hl=en",
+     "collaborators": [],
+     "description": "Visual identity, communication, art direction, and packaging design for Idaaya, a Himalayan Sipping Rum.\n\nMade at The Brewhouse.",
+     "attachments": [
+      {
+       "type": "image",
+       "width": 1080,
+       "height": 1350,
+       "url": "/content/media/Idaaya-1.jpg"
+      },
+      {
+       "type": "video",
+       "width": 2160,
+       "height": 3840,
+       "url": "/content/media/Idaaya-2.mp4"
+      },
+      {
+       "type": "image",
+       "width": 4501,
+       "height": 5626,
+       "url": "/content/media/Idaaya-3.png"
+      },
+      {
+       "type": "image",
+       "width": 704,
+       "height": 786,
+       "url": "/content/media/Idaaya-4.gif"
+      },
+      {
+       "type": "video",
+       "width": 2160,
+       "height": 3840,
+       "url": "/content/media/Idaaya-5.mp4"
+      },
+      {
+       "type": "image",
+       "width": 4501,
+       "height": 5626,
+       "url": "/content/media/Idaaya-6.png"
+      },
+      {
+       "type": "video",
+       "width": 888,
+       "height": 1024,
+       "url": "/content/media/Idaaya-7.mp4"
+      },
+      {
+       "type": "video",
+       "width": 1080,
+       "height": 1920,
+       "url": "/content/media/Idaaya-8.mp4"
+      },
+      {
+       "type": "image",
+       "width": 1080,
+       "height": 1350,
+       "url": "/content/media/Idaaya-9.jpg"
+      }
+     ],
+     "type": "project",
+     "title": "Idaaya",
+     "company": ""
+    },
+    {
+     "id": "Ol4c5HnmmoRnK6Jv8feK",
+     "year": "2024",
+     "heading": "Gift cards",
+     "url": null,
+     "collaborators": [],
+     "description": "Festive gift card design for VegNonVeg.\n\nMade at The Brewhouse.",
+     "attachments": [
+      {
+       "type": "image",
+       "width": 1564,
+       "height": 1116,
+       "url": "/content/media/Gift-cards-1.png"
+      },
+      {
+       "type": "image",
+       "width": 4501,
+       "height": 4497,
+       "url": "/content/media/Gift-cards-2.jpg"
+      },
+      {
+       "type": "image",
+       "width": 4501,
+       "height": 6335,
+       "url": "/content/media/Gift-cards-3.jpg"
+      },
+      {
+       "type": "image",
+       "width": 3000,
+       "height": 2250,
+       "url": "/content/media/Gift-cards-4.gif"
+      }
+     ],
+     "type": "project",
+     "title": "Gift cards",
+     "company": ""
+    },
+    {
+     "id": "d11iWVB6M787KgAJ8hVy",
+     "year": "2024",
+     "heading": "Hyperspace",
+     "url": null,
+     "collaborators": [
+      {
+       "displayName": "Abhilash",
+       "profilePhoto": "/content/collaborators/abhilashbaishya.jpg",
+       "profileURL": "https://read.cv/abhilashbaishya"
+      }
+     ],
+     "description": "Visual Identity and branding for an NFT marketplace.",
+     "attachments": [
+      {
+       "type": "image",
+       "width": 960,
+       "height": 540,
+       "url": "/content/media/Hyperspace-1.gif"
+      },
+      {
+       "type": "image",
+       "width": 2048,
+       "height": 2048,
+       "url": "/content/media/Hyperspace-2.jpg"
+      },
+      {
+       "type": "image",
+       "width": 2048,
+       "height": 2048,
+       "url": "/content/media/Hyperspace-3.jpg"
+      },
+      {
+       "type": "image",
+       "width": 2048,
+       "height": 2048,
+       "url": "/content/media/Hyperspace-4.png"
+      },
+      {
+       "type": "image",
+       "width": 2048,
+       "height": 2048,
+       "url": "/content/media/Hyperspace-5.jpg"
+      },
+      {
+       "type": "image",
+       "width": 2048,
+       "height": 2048,
+       "url": "/content/media/Hyperspace-6.png"
+      }
+     ],
+     "type": "project",
+     "title": "Hyperspace",
+     "company": ""
+    },
+    {
+     "id": "jPrbafuSeSx4kgTn9f0y",
+     "year": "2024",
+     "heading": "Nike Air Max Day",
+     "url": "https://www.instagram.com/vegnonveg/?hl=en",
+     "collaborators": [],
+     "description": "In-store 3D anaglyph graphics for VegNonVeg Bombay, celebrating Nike Air Max Day and the launch of the Air Max DN.\n\nMade at The Brewhouse.",
+     "attachments": [
+      {
+       "type": "image",
+       "width": 1554,
+       "height": 790,
+       "url": "/content/media/Nike-Air-Max-Day-1.png"
+      },
+      {
+       "type": "image",
+       "width": 6000,
+       "height": 4000,
+       "url": "/content/media/Nike-Air-Max-Day-2.jpg"
+      },
+      {
+       "type": "image",
+       "width": 6000,
+       "height": 4000,
+       "url": "/content/media/Nike-Air-Max-Day-3.jpg"
+      },
+      {
+       "type": "image",
+       "width": 6000,
+       "height": 4000,
+       "url": "/content/media/Nike-Air-Max-Day-4.jpg"
+      }
+     ],
+     "type": "project",
+     "title": "Nike Air Max Day",
+     "company": ""
+    },
+    {
+     "id": "uYvmY0TB0RJRwXBnwsDO",
+     "year": "2022",
+     "heading": "Katha Illustrations",
+     "url": null,
+     "collaborators": [],
+     "description": "Logo identity and illustrations for a specialty coffee and artisanal bakehouse, Katha.",
+     "attachments": [
+      {
+       "type": "image",
+       "width": 986,
+       "height": 990,
+       "url": "/content/media/Katha-Illustrations-1.png"
+      },
+      {
+       "type": "image",
+       "width": 1200,
+       "height": 1600,
+       "url": "/content/media/Katha-Illustrations-2.jpg"
+      },
+      {
+       "type": "image",
+       "width": 838,
+       "height": 1108,
+       "url": "/content/media/Katha-Illustrations-3.png"
+      },
+      {
+       "type": "image",
+       "width": 4167,
+       "height": 4168,
+       "url": "/content/media/Katha-Illustrations-4.png"
+      }
+     ],
+     "type": "project",
+     "title": "Katha Illustrations",
+     "company": ""
+    },
+    {
+     "id": "vaBzHo6Sq0YHHMO8PhzU",
+     "year": "2022",
+     "heading": "ISRO (Rebrand)",
+     "url": null,
+     "collaborators": [
+      {
+       "displayName": "Abhilash",
+       "profilePhoto": "/content/collaborators/abhilashbaishya.jpg",
+       "profileURL": "https://read.cv/abhilashbaishya"
+      }
+     ],
+     "description": "New age modern and monochromatic brand identity refresh for Indian Space Research Organisation.",
+     "attachments": [
+      {
+       "type": "image",
+       "width": 2146,
+       "height": 1224,
+       "url": "/content/media/ISRO-Rebrand-1.png"
+      },
+      {
+       "type": "image",
+       "width": 2146,
+       "height": 1000,
+       "url": "/content/media/ISRO-Rebrand-2.png"
+      },
+      {
+       "type": "image",
+       "width": 2146,
+       "height": 1434,
+       "url": "/content/media/ISRO-Rebrand-3.png"
+      },
+      {
+       "type": "image",
+       "width": 2146,
+       "height": 982,
+       "url": "/content/media/ISRO-Rebrand-4.png"
+      },
+      {
+       "type": "image",
+       "width": 2146,
+       "height": 2078,
+       "url": "/content/media/ISRO-Rebrand-5.png"
+      },
+      {
+       "type": "image",
+       "width": 2146,
+       "height": 1389,
+       "url": "/content/media/ISRO-Rebrand-6.png"
+      },
+      {
+       "type": "image",
+       "width": 2151,
+       "height": 1313,
+       "url": "/content/media/ISRO-Rebrand-7.png"
+      }
+     ],
+     "type": "project",
+     "title": "ISRO (Rebrand)",
+     "company": ""
+    },
+    {
+     "id": "hX362Jn8VEegNptJd3np",
+     "year": "2020",
+     "heading": "Fae Beauty",
+     "url": null,
+     "collaborators": [],
+     "description": "Some fun visual campaigns and illustrations for Fae Beauty's digital and print media platforms.",
+     "attachments": [
+      {
+       "type": "video",
+       "width": 720,
+       "height": 720,
+       "url": "/content/media/Fae-Beauty-1.mp4"
+      },
+      {
+       "type": "image",
+       "width": 770,
+       "height": 772,
+       "url": "/content/media/Fae-Beauty-2.png"
+      },
+      {
+       "type": "image",
+       "width": 1232,
+       "height": 1230,
+       "url": "/content/media/Fae-Beauty-3.png"
+      },
+      {
+       "type": "image",
+       "width": 1230,
+       "height": 1226,
+       "url": "/content/media/Fae-Beauty-4.png"
+      },
+      {
+       "type": "image",
+       "width": 782,
+       "height": 782,
+       "url": "/content/media/Fae-Beauty-5.gif"
+      }
+     ],
+     "type": "project",
+     "title": "Fae Beauty",
+     "company": ""
+    }
+   ]
+  },
+  {
+   "name": "Work Experience",
+   "items": [
+    {
+     "id": "N3FS45ibjdujk1akUL5Y",
+     "year": "2022 — Now",
+     "heading": "Graphic Designer at The Brewhouse",
+     "url": "https://www.thebrewhouse.in/",
+     "collaborators": [],
+     "description": "At The Brewhouse, I plan, develop and create the visual identity, branding, print and packaging design, and campaign strategy. I collaborate closely with cross-functional teams to conceptualize and execute impactful campaigns.",
+     "attachments": [],
+     "type": "workExperience",
+     "title": "Graphic Designer",
+     "company": "The Brewhouse",
+     "location": "New Delhi"
+    },
+    {
+     "id": "vBQvHwLS8zhi3fnvKgQY",
+     "year": "2021 — 2022",
+     "heading": "Graphic Designer at Nappa Dori",
+     "url": "https://www.instagram.com/nappadori/?hl=en",
+     "collaborators": [],
+     "description": "My role as a Graphic Designer at Nappa Dori included crafting high-quality packaging designs and artwork for merchandise, developing store signage, planning campaign shoots, and managing the brand's visual communication across digital and print platforms.",
+     "attachments": [],
+     "type": "workExperience",
+     "title": "Graphic Designer",
+     "company": "Nappa Dori",
+     "location": "New Delhi"
+    },
+    {
+     "id": "Km39mx9uV95fV4AonTgH",
+     "year": "2020 — 2021",
+     "heading": "Graphic Designer at Fae Beauty",
+     "url": "https://www.instagram.com/faebeautyofficial/?hl=en",
+     "collaborators": [],
+     "description": "Focusing on the brand's visual communication via graphic design mediums like motion design, typography, and illustrations across all digital and print media platforms, along with product packaging design and new campaign ideas.",
+     "attachments": [],
+     "type": "workExperience",
+     "title": "Graphic Designer",
+     "company": "Fae Beauty",
+     "location": "Mumbai"
+    }
+   ]
+  },
+  {
+   "name": "Exhibitions",
+   "items": [
+    {
+     "id": "MClD3uPZJ96p58xolnkI",
+     "year": "2020",
+     "heading": "Optikal Asylum at FC Road, Pune",
+     "url": "https://www.skillboxes.com/blog/optikal-asylum-a-kaleidoscope-into-the-alternate-and-independent/",
+     "collaborators": [],
+     "description": "Showcased a selection of my illustrations here",
+     "attachments": [
+      {
+       "type": "image",
+       "width": 820,
+       "height": 1051,
+       "url": "/content/media/Optikal-Asylum-at-FC-Road-Pune-1.jpg"
+      },
+      {
+       "type": "image",
+       "width": 1125,
+       "height": 1114,
+       "url": "/content/media/Optikal-Asylum-at-FC-Road-Pune-2.jpg"
+      },
+      {
+       "type": "image",
+       "width": 1125,
+       "height": 1128,
+       "url": "/content/media/Optikal-Asylum-at-FC-Road-Pune-3.jpg"
+      },
+      {
+       "type": "image",
+       "width": 1125,
+       "height": 1136,
+       "url": "/content/media/Optikal-Asylum-at-FC-Road-Pune-4.jpg"
+      }
+     ],
+     "type": "exhibition",
+     "title": "Optikal Asylum",
+     "venue": "FC Road, Pune",
+     "location": "Maharashtra"
+    }
+   ]
+  },
+  {
+   "name": "Contact",
+   "items": [
+    {
+     "id": "xB5CkAye5yFjorLNT06F",
+     "platform": "Instagram",
+     "handle": "saumya._1",
+     "url": "https://instagram.com/saumya._1"
+    },
+    {
+     "id": "CRneFn3bCqwikLX2kGf8",
+     "platform": "Email",
+     "handle": "smytrvd@gmail.com",
+     "url": "mailto:smytrvd@gmail.com"
+    },
+    {
+     "id": "00Yzh1prhaDu9ClAKni4",
+     "platform": "LinkedIn",
+     "handle": "saumya-trivedi-b59236180/",
+     "url": "https://linkedin.com/in/saumya-trivedi-b59236180/"
+    }
+   ]
+  }
+ ]
 }
