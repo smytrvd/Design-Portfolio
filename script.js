@@ -81,3 +81,34 @@
 
   layoutAll();
 })();
+
+/* iOS Safari refuses to autoplay video in Low Power Mode, and can decline when
+   several videos compete for playback. The design has no player controls, so a
+   refused video is just a black box the visitor cannot start. Reveal controls
+   only on the ones that actually failed, leaving autoplaying video untouched. */
+(function () {
+  var videos = Array.prototype.slice.call(document.querySelectorAll('video'));
+
+  function attempt(video) {
+    var played = video.play();
+    if (!played || typeof played.catch !== 'function') { return; }
+    played.then(function () {
+      video.dataset.autoplayed = '1';
+      video.controls = false;
+    }).catch(function () {
+      video.controls = true;
+    });
+  }
+
+  videos.forEach(attempt);
+
+  // A page opened in a background tab has autoplay refused as well, so retry
+  // once it is really on screen. Videos that already autoplayed are left alone,
+  // so a visitor who deliberately paused one is not overridden.
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) { return; }
+    videos.forEach(function (video) {
+      if (video.paused && !video.dataset.autoplayed) { attempt(video); }
+    });
+  });
+})();
