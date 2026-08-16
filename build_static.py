@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate a vanilla HTML/CSS version of the read.cv Next.js site.
 
-Reads site/content/profileData.json and writes site/index.html + site/info.html.
+Reads content/profileData.json and writes index.html + info.html.
 Mirrors what the original Next.js app/page.js rendered: a projects view and an
 info view. Run it after editing profileData.json:
 
@@ -14,7 +14,8 @@ import os
 import shutil
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(ROOT, "site")
+# The repo root is the web root: GitHub Pages publishes it as-is.
+OUT = ROOT
 
 with open(os.path.join(OUT, "content/profileData.json")) as f:
     cv = json.load(f)
