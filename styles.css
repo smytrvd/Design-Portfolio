@@ -8,9 +8,8 @@
 :root {
   /* Fixed page background on every screen — the device's dark/light preference is
      deliberately ignored, so the text and border tokens stay pinned to it below.
-     The hex is the sRGB fallback for browsers without oklch(). */
+     This hex is the sRGB equivalent of the oklch() value applied further down. */
   --background-color: #151617;
-  --background-color: oklch(0.2 0.003 240);
   --color: #eee;
   --border: rgba(255, 255, 255, 0.2);
   --padding: clamp(16px, 6vw, 48px);
@@ -22,6 +21,18 @@
      this, while the image column is still sized off the full value, so narrowing
      the text widens the gap instead of the images. */
   --text-column: max(25%, 400px);
+}
+
+/* Custom properties are not validated when they are declared, so writing the
+   oklch() value straight into the token would overwrite the hex even in browsers
+   that cannot parse it — var() would then resolve to garbage, the declaration
+   would be thrown away, and the page would render on a transparent (white)
+   background. Safari before 16.4 does exactly that. Gating on real support keeps
+   the oklch value for browsers that have it and the hex everywhere else. */
+@supports (background-color: oklch(0.2 0.003 240)) {
+  :root {
+    --background-color: oklch(0.2 0.003 240);
+  }
 }
 
 body {
