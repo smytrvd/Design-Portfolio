@@ -93,22 +93,31 @@
     var played = video.play();
     if (!played || typeof played.catch !== 'function') { return; }
     played.then(function () {
-      video.dataset.autoplayed = '1';
       video.controls = false;
     }).catch(function () {
+      // Refused — in Low Power Mode, for instance. Without controls the video
+      // would be an unstartable black box, so give the visitor a way in.
       video.controls = true;
     });
   }
 
-  videos.forEach(attempt);
-
-  // A page opened in a background tab has autoplay refused as well, so retry
-  // once it is really on screen. Videos that already autoplayed are left alone,
-  // so a visitor who deliberately paused one is not overridden.
-  document.addEventListener('visibilitychange', function () {
-    if (document.hidden) { return; }
-    videos.forEach(function (video) {
-      if (video.paused && !video.dataset.autoplayed) { attempt(video); }
-    });
-  });
+  // iOS Safari allows only a few simultaneous video decoders, and a 4K clip is
+  // expensive enough that asking for all of them at once loses the biggest
+  // ones entirely. Play only what is on screen and pause the rest, so the page
+  // never needs more than a couple of decoders at a time.
+  if (typeof IntersectionObserver === 'function') {
+    var watcher = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var video = entry.target;
+        if (entry.isIntersecting) {
+          if (video.paused) { attempt(video); }
+        } else if (!video.paused) {
+          video.pause();
+        }
+      });
+    }, { rootMargin: '100px 0px', threshold: 0.25 });
+    videos.forEach(function (video) { watcher.observe(video); });
+  } else {
+    videos.forEach(attempt);
+  }
 })();

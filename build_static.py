@@ -64,7 +64,10 @@ def media_item(att, link):
         inner = '<img loading="lazy" src="%s" alt="">' % src
     else:
         inner = (
-            '<video src="%s" autoplay muted playsinline loop preload="metadata"></video>'
+            # No autoplay attribute: script.js starts playback when a video
+            # scrolls into view instead, so the page never asks iOS for more
+            # simultaneous video decoders than it is willing to give.
+            '<video src="%s" muted playsinline loop preload="metadata"></video>'
             % src
         )
     attrs = (
