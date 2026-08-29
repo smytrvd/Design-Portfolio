@@ -45,6 +45,13 @@ The HTML it writes is plain and readable, so small one-off tweaks can also be ma
 directly in `index.html` / `info.html` — just note that rerunning the generator
 overwrites them.
 
+Two flags the generator understands, both set per entry in `profileData.json`:
+
+- `"hidden": true` on a project keeps it in the data but leaves it off the page.
+  Set it back to `false` or delete the key to show it again.
+- `"fullWidth": true` on an attachment makes that item span the whole grid
+  instead of sitting in one masonry column.
+
 ## Design notes
 
 Everything visual lives in `styles.css`:

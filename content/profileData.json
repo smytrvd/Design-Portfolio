@@ -33,6 +33,61 @@
  },
  "projects": [
   {
+   "id": "SilverSpecialityCoffee2025",
+   "year": "2025",
+   "heading": "Silver Speciality Coffee",
+   "url": null,
+   "collaborators": [],
+   "description": "Logo, Visual Identity and Branding",
+   "attachments": [
+    {
+     "type": "image",
+     "width": 1242,
+     "height": 1240,
+     "url": "/content/media/Silver-Speciality-Coffee-0.png"
+    },
+    {
+     "type": "image",
+     "width": 774,
+     "height": 1208,
+     "url": "/content/media/Silver-Speciality-Coffee-1.png"
+    },
+    {
+     "type": "image",
+     "width": 642,
+     "height": 874,
+     "url": "/content/media/Silver-Speciality-Coffee-12.png"
+    },
+    {
+     "type": "image",
+     "width": 718,
+     "height": 1204,
+     "url": "/content/media/Silver-Speciality-Coffee-11.png"
+    },
+    {
+     "type": "image",
+     "width": 1928,
+     "height": 1206,
+     "url": "/content/media/Silver-Speciality-Coffee-9.png"
+    },
+    {
+     "type": "image",
+     "width": 958,
+     "height": 1204,
+     "url": "/content/media/Silver-Speciality-Coffee-10.png"
+    },
+    {
+     "type": "image",
+     "width": 624,
+     "height": 874,
+     "url": "/content/media/Silver-Speciality-Coffee-13.png"
+    }
+   ],
+   "type": "project",
+   "title": "Silver Speciality Coffee",
+   "company": ""
+  },
+  {
    "id": "HobbNySaaFw2AknpTIcX",
    "year": "2024",
    "heading": "Idaaya",
@@ -367,7 +422,8 @@
    ],
    "type": "project",
    "title": "Fae Beauty",
-   "company": ""
+   "company": "",
+   "hidden": true
   }
  ],
  "sideProjects": [],

@@ -201,8 +201,14 @@ hr {
   align-items: flex-start;
 }
 
-.masonry.cols-2 {
+/* A block of balanced columns. The grid itself stays a vertical stack so that
+   full-width items can sit between blocks, spanning the whole width. */
+.masonryBlock {
+  display: flex;
   flex-direction: row;
+  gap: var(--gutter);
+  align-items: flex-start;
+  width: 100%;
 }
 
 .masonryColumn {

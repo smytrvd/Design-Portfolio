@@ -37,19 +37,36 @@
       return;
     }
 
-    var columns = [];
-    var heights = [];
-    for (var i = 0; i < count; i++) {
-      var column = document.createElement('div');
-      column.className = 'masonryColumn';
-      grid.el.appendChild(column);
-      columns.push(column);
-      heights.push(0);
+    var columnWidth = (grid.el.clientWidth - GUTTER * (count - 1)) / count;
+    var columns = null;
+    var heights = null;
+
+    // Items marked data-full span the whole width, so the grid is built as a
+    // stack of segments: a block of balanced columns, a full-width item, then a
+    // fresh block. Column heights reset after each break, which is what keeps
+    // the items following a full-width one aligned along its bottom edge.
+    function startBlock() {
+      var block = document.createElement('div');
+      block.className = 'masonryBlock';
+      columns = [];
+      heights = [];
+      for (var i = 0; i < count; i++) {
+        var column = document.createElement('div');
+        column.className = 'masonryColumn';
+        block.appendChild(column);
+        columns.push(column);
+        heights.push(0);
+      }
+      grid.el.appendChild(block);
     }
 
-    var columnWidth = (grid.el.clientWidth - GUTTER * (count - 1)) / count;
-
     grid.items.forEach(function (item) {
+      if (item.getAttribute('data-full')) {
+        grid.el.appendChild(item);
+        columns = null;
+        return;
+      }
+      if (!columns) { startBlock(); }
       var shortest = heights.indexOf(Math.min.apply(null, heights));
       var w = parseFloat(item.getAttribute('data-w')) || 1;
       var h = parseFloat(item.getAttribute('data-h')) || 1;
@@ -60,6 +77,9 @@
 
   function layoutAll() {
     grids.forEach(layout);
+    // Laying out detaches and re-attaches every item, which pauses any video
+    // that was playing. Let the playback code know so it can pick them back up.
+    document.dispatchEvent(new CustomEvent('masonry:layout'));
   }
 
   // Observe the containers themselves: the box can change width without a window
@@ -82,42 +102,48 @@
   layoutAll();
 })();
 
-/* iOS Safari refuses to autoplay video in Low Power Mode, and can decline when
-   several videos compete for playback. The design has no player controls, so a
-   refused video is just a black box the visitor cannot start. Reveal controls
-   only on the ones that actually failed, leaving autoplaying video untouched. */
+/* Video plays continuously on loop. The autoplay and loop attributes do the
+   work; this only restarts playback after something interrupts it — laying out
+   the masonry detaches every item, which pauses whatever was playing — and
+   reveals controls if a browser refuses autoplay outright (iOS in Low Power
+   Mode), where the design would otherwise leave an unstartable black box. */
 (function () {
   var videos = Array.prototype.slice.call(document.querySelectorAll('video'));
 
   function attempt(video) {
+    // Safari honours the muted *property*; the attribute alone is unreliable
+    // once an element has been moved around the DOM, and an unmuted video is
+    // refused autoplay outright.
+    video.muted = true;
+    video.defaultMuted = true;
     var played = video.play();
     if (!played || typeof played.catch !== 'function') { return; }
     played.then(function () {
       video.controls = false;
     }).catch(function () {
-      // Refused — in Low Power Mode, for instance. Without controls the video
-      // would be an unstartable black box, so give the visitor a way in.
       video.controls = true;
     });
   }
 
-  // iOS Safari allows only a few simultaneous video decoders, and a 4K clip is
-  // expensive enough that asking for all of them at once loses the biggest
-  // ones entirely. Play only what is on screen and pause the rest, so the page
-  // never needs more than a couple of decoders at a time.
-  if (typeof IntersectionObserver === 'function') {
-    var watcher = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        var video = entry.target;
-        if (entry.isIntersecting) {
-          if (video.paused) { attempt(video); }
-        } else if (!video.paused) {
-          video.pause();
-        }
-      });
-    }, { rootMargin: '100px 0px', threshold: 0.25 });
-    videos.forEach(function (video) { watcher.observe(video); });
-  } else {
-    videos.forEach(attempt);
+  function playAll() {
+    videos.forEach(function (video) {
+      if (video.paused) { attempt(video); }
+    });
   }
+
+  document.addEventListener('masonry:layout', playAll);
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden) { playAll(); }
+  });
+  videos.forEach(function (video) {
+    // A loop that ever ends (a stall, a decoder eviction) restarts itself.
+    video.addEventListener('pause', function () {
+      // If controls are showing, autoplay was refused and the visitor is in
+      // charge — restarting here would fight them every time they hit pause.
+      if (video.controls) { return; }
+      setTimeout(function () { if (video.paused) { attempt(video); } }, 200);
+    });
+  });
+
+  playAll();
 })();

@@ -5,3 +5,6 @@
 node_modules/
 .next/
 out/
+
+# staging area for incoming project media, not part of the site
+_incoming/

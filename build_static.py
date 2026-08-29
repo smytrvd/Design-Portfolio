@@ -23,12 +23,28 @@ with open(os.path.join(OUT, "content/profileData.json")) as f:
 g = cv["general"]
 contact = cv["contact"]
 
-# page.js: combineCollections(cv.projects, cv.sideProjects) filtered to those with attachments
-projects = [p for p in (cv["projects"] + cv["sideProjects"]) if p["attachments"]]
+# page.js: combineCollections(cv.projects, cv.sideProjects) filtered to those with
+# attachments. A project with "hidden": true is kept in the data but left off the
+# page — set it back to false (or remove the key) to show it again.
+projects = [
+    p for p in (cv["projects"] + cv["sideProjects"])
+    if p["attachments"] and not p.get("hidden")
+]
 
 
 def esc(s):
     return html.escape(s or "", quote=True)
+
+
+def versioned(name):
+    """Append a content hash so a changed stylesheet or script is never served
+    from a stale cache after a deploy."""
+    import hashlib
+    path = os.path.join(OUT, name)
+    if not os.path.exists(path):
+        return name
+    digest = hashlib.md5(open(path, "rb").read()).hexdigest()[:8]
+    return "%s?v=%s" % (name, digest)
 
 
 # Terms that read badly when a line break lands inside them. Joined with
@@ -64,21 +80,19 @@ def media_item(att, link):
         inner = '<img loading="lazy" src="%s" alt="">' % src
     else:
         inner = (
-            # No autoplay attribute: script.js starts playback when a video
-            # scrolls into view instead, so the page never asks iOS for more
-            # simultaneous video decoders than it is willing to give.
-            '<video src="%s" muted playsinline loop preload="metadata"></video>'
+            # autoplay keeps the browser's own behaviour as the baseline;
+            # script.js additionally pauses whatever scrolls out of view so the
+            # page never holds more simultaneous decoders than iOS will give.
+            '<video src="%s" autoplay muted playsinline loop preload="auto"></video>'
             % src
         )
     attrs = (
-        'class="media" style="aspect-ratio: %s" data-w="%s" data-h="%s"'
-        % (aspect, att["width"], att["height"])
+        'class="media" style="aspect-ratio: %s" data-w="%s" data-h="%s"%s'
+        % (aspect, att["width"], att["height"],
+           ' data-full="1"' if att.get("fullWidth") else "")
     )
-    if link:
-        return (
-            '<a href="%s" target="_blank" rel="noopener noreferrer" %s>%s</a>'
-            % (esc(link), attrs, inner)
-        )
+    # Media is never a link: the project heading carries the outbound link, and
+    # wrapping every image in an anchor made the whole grid clickable.
     return "<div %s>%s</div>" % (attrs, inner)
 
 
@@ -143,7 +157,7 @@ def page(title, body, extra_head=""):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;display=swap">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="%s">
   <link rel="icon" href="data:,">%s
 </head>
 <body>
@@ -161,6 +175,7 @@ def page(title, body, extra_head=""):
         esc(g.get("about") or g.get("byline")),
         esc(title),
         esc(g.get("about") or g.get("byline")),
+        versioned("styles.css"),
         extra_head,
         esc(g["displayName"]),
         body,
@@ -175,7 +190,8 @@ projects_html = "\n".join(
 )
 index_body = '    <div class="projects">\n%s\n    </div>' % projects_html
 index_html = page(
-    site_title, index_body, extra_head='\n  <script src="script.js" defer></script>'
+    site_title, index_body,
+    extra_head='\n  <script src="%s" defer></script>' % versioned("script.js"),
 )
 
 # --- info.html ---
