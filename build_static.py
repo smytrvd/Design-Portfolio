@@ -86,7 +86,9 @@ def rich_text(text):
 def media_item(att, link):
     aspect = "%s / %s" % (att["width"], att["height"])
     # JSON stores server-absolute paths; relative keeps the pages openable from disk too.
-    src = esc(att["url"].lstrip("/"))
+    # The content hash means replacing an image without renaming it still reaches
+    # visitors, instead of being masked by a cached copy of the old one.
+    src = esc(versioned(att["url"].lstrip("/")))
     if att["type"] == "image":
         inner = '<img loading="lazy" src="%s" alt="">' % src
     else:
