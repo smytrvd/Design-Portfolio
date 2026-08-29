@@ -26,9 +26,15 @@ contact = cv["contact"]
 # page.js: combineCollections(cv.projects, cv.sideProjects) filtered to those with
 # attachments. A project with "hidden": true is kept in the data but left off the
 # page — set it back to false (or remove the key) to show it again.
+def visible(project):
+    """Attachments minus any marked "hidden": true — kept in the data, left off
+    the page, so they can be brought back by flipping the flag."""
+    return [a for a in project["attachments"] if not a.get("hidden")]
+
+
 projects = [
     p for p in (cv["projects"] + cv["sideProjects"])
-    if p["attachments"] and not p.get("hidden")
+    if visible(p) and not p.get("hidden")
 ]
 
 
@@ -55,6 +61,11 @@ NO_BREAK = [
     # Just the head of the org name, not all four words: gluing the whole thing
     # makes a run so wide it owns its line, which strands the words before it.
     "Indian Space",
+    # A product name reads badly split across lines.
+    "VegNonVeg x Beats",
+    # Long enough that the run will not fit after "Kafeel,", so it moves down
+    # as a unit rather than leaving "as" stranded at the end of the line.
+    "as an extension",
 ]
 
 
@@ -122,7 +133,7 @@ def project_block(p, last):
             )
         parts.append("<p>In collaboration with&nbsp;%s</p>" % "".join(links))
 
-    items = "\n          ".join(media_item(a, url) for a in p["attachments"])
+    items = "\n          ".join(media_item(a, url) for a in visible(p))
 
     block = """      <div class="project">
         <div class="projectInfo">

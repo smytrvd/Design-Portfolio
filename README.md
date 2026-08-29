@@ -49,8 +49,16 @@ Two flags the generator understands, both set per entry in `profileData.json`:
 
 - `"hidden": true` on a project keeps it in the data but leaves it off the page.
   Set it back to `false` or delete the key to show it again.
+- `"hidden": true` on a single attachment does the same for one image or video.
 - `"fullWidth": true` on an attachment makes that item span the whole grid
   instead of sitting in one masonry column.
+
+To rearrange a project's images, edit `_incoming/` and run the sync script with
+the project's heading and the filename prefix:
+
+```bash
+python3 sync_project.py "VegNonVeg x Beats" Beats
+```
 
 ## Design notes
 

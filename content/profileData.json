@@ -33,12 +33,86 @@
  },
  "projects": [
   {
+   "id": "VegNonVegxBeats2026",
+   "year": "2026",
+   "heading": "VegNonVeg x Beats",
+   "url": null,
+   "collaborators": [],
+   "description": "Headphone design, packaging and art direction.\n\nMade at The Brewhouse.",
+   "attachments": [
+    {
+     "type": "image",
+     "width": 1122,
+     "height": 1402,
+     "url": "/content/media/VegNonVeg-x-Beats-1.png"
+    },
+    {
+     "type": "image",
+     "width": 1200,
+     "height": 1600,
+     "url": "/content/media/VegNonVeg-x-Beats-3.jpg"
+    },
+    {
+     "type": "image",
+     "width": 1200,
+     "height": 1600,
+     "url": "/content/media/VegNonVeg-x-Beats-5.jpg"
+    },
+    {
+     "type": "image",
+     "width": 1122,
+     "height": 1054,
+     "url": "/content/media/VegNonVeg-x-Beats-14.png"
+    },
+    {
+     "type": "image",
+     "width": 1200,
+     "height": 1600,
+     "url": "/content/media/VegNonVeg-x-Beats-15.jpg"
+    },
+    {
+     "type": "image",
+     "width": 1122,
+     "height": 786,
+     "url": "/content/media/VegNonVeg-x-Beats-17.png"
+    }
+   ],
+   "type": "project",
+   "title": "VegNonVeg x Beats",
+   "company": ""
+  },
+  {
+   "id": "MusicCartVegNonVegHyderabad2026",
+   "year": "2026",
+   "heading": "Music cart, VegNonVeg Hyderabad",
+   "url": null,
+   "collaborators": [],
+   "description": "Made with sign painter Kafeel, as an extension of the VegNonVeg x Beats packaging sleeve design for the Hyderabad store launch.\n\nMade at The Brewhouse.",
+   "attachments": [
+    {
+     "type": "image",
+     "width": 1142,
+     "height": 1206,
+     "url": "/content/media/Music-cart-VegNonVeg-Hyderabad-1.png"
+    },
+    {
+     "type": "image",
+     "width": 1200,
+     "height": 1500,
+     "url": "/content/media/Music-cart-VegNonVeg-Hyderabad-2.jpg"
+    }
+   ],
+   "type": "project",
+   "title": "Music cart, VegNonVeg Hyderabad",
+   "company": ""
+  },
+  {
    "id": "SilverSpecialityCoffee2025",
    "year": "2025",
    "heading": "Silver Speciality Coffee",
    "url": null,
    "collaborators": [],
-   "description": "Logo, Visual Identity and Branding",
+   "description": "Logo, Visual Identity and Branding.",
    "attachments": [
     {
      "type": "image",
@@ -166,25 +240,29 @@
      "type": "image",
      "width": 1564,
      "height": 1116,
-     "url": "/content/media/Gift-cards-1.png"
+     "url": "/content/media/Gift-cards-1.png",
+     "fullWidth": true
     },
     {
      "type": "image",
      "width": 2400,
      "height": 2398,
-     "url": "/content/media/Gift-cards-2.jpg"
+     "url": "/content/media/Gift-cards-2.jpg",
+     "hidden": true
     },
     {
      "type": "image",
      "width": 1705,
      "height": 2400,
-     "url": "/content/media/Gift-cards-3.jpg"
+     "url": "/content/media/Gift-cards-3.jpg",
+     "hidden": true
     },
     {
      "type": "image",
      "width": 3000,
      "height": 2250,
-     "url": "/content/media/Gift-cards-4.gif"
+     "url": "/content/media/Gift-cards-4.gif",
+     "hidden": true
     }
    ],
    "type": "project",
@@ -200,7 +278,7 @@
     {
      "displayName": "Abhilash",
      "profilePhoto": "/content/collaborators/abhilashbaishya.jpg",
-     "profileURL": "https://read.cv/abhilashbaishya"
+     "profileURL": "https://abhilashbaishya.com/"
     }
    ],
    "description": "Visual Identity and branding for an NFT marketplace.",
@@ -281,7 +359,8 @@
    ],
    "type": "project",
    "title": "Nike Air Max Day",
-   "company": ""
+   "company": "",
+   "hidden": true
   },
   {
    "id": "uYvmY0TB0RJRwXBnwsDO",
@@ -318,7 +397,8 @@
    ],
    "type": "project",
    "title": "Katha Illustrations",
-   "company": ""
+   "company": "",
+   "hidden": true
   },
   {
    "id": "vaBzHo6Sq0YHHMO8PhzU",
@@ -329,7 +409,7 @@
     {
      "displayName": "Abhilash",
      "profilePhoto": "/content/collaborators/abhilashbaishya.jpg",
-     "profileURL": "https://read.cv/abhilashbaishya"
+     "profileURL": "https://abhilashbaishya.com/"
     }
    ],
    "description": "New age modern and monochromatic brand identity refresh for Indian Space Research Organisation.",
@@ -379,7 +459,8 @@
    ],
    "type": "project",
    "title": "ISRO (Rebrand)",
-   "company": ""
+   "company": "",
+   "hidden": true
   },
   {
    "id": "hX362Jn8VEegNptJd3np",
