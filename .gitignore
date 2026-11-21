@@ -1,10 +1,7 @@
 .DS_Store
-*.log
-
-# Leftovers from the original Next.js export
-node_modules/
-.next/
-out/
-
-# staging area for incoming project media, not part of the site
+**/.DS_Store
 _incoming/
+
+v1/content/media/Posters/
+v1/content/media/Typography/
+v1/content/media/silverxcoffee_*
