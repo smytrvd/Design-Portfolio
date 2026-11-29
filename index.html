@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Saumya Trivedi — Designer & Art Director</title>
+<title>Saumya Trivedi – Portfolio (mockup)</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Saumya Trivedi — designer and art director in New Delhi. Mockup of the new index layout.">
 <link rel="preload" href="fonts/ABCAreal-Regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -134,7 +134,7 @@ header .menu a + a { margin-left: 16px; }
   pointer-events: none;
 }
 .clock { left: var(--pad); }
-.copyright { right: var(--pad); }
+.copyright { right: var(--pad); white-space: nowrap; }
 
 /* hover cover image */
 #hoverimg {
@@ -234,7 +234,16 @@ header .menu a + a { margin-left: 16px; }
 .item.full { grid-column: 1 / -1; }
 .item.half { grid-column: 1 / 2; }
 .trio { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: inherit; column-gap: 0.99em; }
-.media { background: #eceade; }
+.media { background: #eceade; overflow: hidden; }
+.item.centred { max-width: calc(50% - 0.495em); margin-inline: auto; }
+.duo { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 0.99em; }
+.stack { display: grid; grid-template-rows: 1fr 1fr; row-gap: 1.19em; min-height: 0; }
+.stack .item, .stack .media { height: 100%; min-height: 0; }
+.stack .media { aspect-ratio: auto; }
+@media (max-width: 767px) { .duo, .stack { display: contents; } .stack .media { aspect-ratio: 4/3; } }
+.media.contain { background: var(--bg); }
+.media.contain img { object-fit: contain; }
+@media (min-width: 768px) { .item.stretch { height: 100%; } .item.stretch .media { aspect-ratio: auto; height: 100%; } }
 .media.oneview { aspect-ratio: 16/9; }
 .media img, .media video { width: 100%; height: 100%; object-fit: cover; display: block; }
 
@@ -314,6 +323,8 @@ header .menu a + a { margin-left: 16px; }
   .isect { grid-template-columns: 1fr; gap: 8px; padding: 12px var(--pad) 18px; }
   .grid { grid-template-columns: 1fr; }
   .item.half { grid-column: auto; }
+  .item.centred { max-width: none; }
+  .cr-long { display: none; }
   header { grid-template-columns: 1fr auto; }
   header .role { display: none; }
   .filters { padding-top: 40px; }
@@ -324,11 +335,11 @@ header .menu a + a { margin-left: 16px; }
 @media (max-width: 767px) {
   .index .row {
     display: grid;
-    grid-template-columns: 4.54em 1fr auto;
+    grid-template-columns: 1fr auto;
     grid-template-areas:
-      "cover cover cover"
-      "no    nm    arrow"
-      ".     desc  desc";
+      "cover cover"
+      "nm    arrow"
+      "desc  desc";
     align-items: start;
     padding: 0 var(--pad) 2.95em;
   }
@@ -347,13 +358,15 @@ header .menu a + a { margin-left: 16px; }
   .index .row .no    { grid-area: no; }
   .index .row .nm    { grid-area: nm; }
   .index .row .arrow { grid-area: arrow; display: block; }
+  .index .row .no { display: none; }
   .index .row .desc  {
     display: block;
     grid-area: desc;
-    margin-top: 0.60em;
+    margin-top: -0.18em;
     color: var(--ink55);
-    max-width: 32ch;
+    max-width: none;
   }
+  .index .row, .index li:last-child .row { border-top: 0; border-bottom: 0; }
   .index .row .kd, .index .row .yr { display: none; }
   .filters { justify-content: space-between; padding-top: 3.2vh; padding-bottom: 2.8em; }
 }
@@ -362,10 +375,12 @@ header .menu a + a { margin-left: 16px; }
 @media (hover: none), (pointer: coarse) {
   #hoverimg { display: none !important; }
 }
+.todo-copy{color:#b4531b;font-style:italic}
 </style>
 </head>
 <body>
 
+<div class="banner mono">Mockup, not the live site. <span class="d"></span>marks a draft line to replace with your own.</div>
 
 <header>
   <a class="who" href="#index">Saumya Trivedi</a>
@@ -390,26 +405,6 @@ header .menu a + a { margin-left: 16px; }
       <span class="yr">2026</span>
       <span class="arrow">↗</span>
     </a></li>
-    <!-- hidden: bring back when the project page is ready
-    <li><span class="row todo">
-      <span class="no">02</span>
-      <span class="nm">NBA Style India<span class="tag">to add</span></span>
-      <span class="desc">A global league rebuilt as content buckets that only make sense in India.</span>
-      <span class="kd">Branding</span>
-      <span class="yr">2025–26</span>
-      <span class="arrow"></span>
-    </span></li>
-    -->
-    <!-- hidden: bring back when the project page is ready
-    <li><span class="row todo">
-      <span class="no">03</span>
-      <span class="nm">Budweiser Magnum<span class="tag">to add</span></span>
-      <span class="desc">Premium without losing the mass — the line a beer brand has to walk in India, held across a feed.</span>
-      <span class="kd">Branding</span>
-      <span class="yr">2025–26</span>
-      <span class="arrow"></span>
-    </span></li>
-    -->
     <li><a class="row" href="#beats" data-img="media/thumb-beats.jpg" style="--cover:url(media/thumb-beats.jpg);--ar:480/600">
       <span class="no">02</span>
       <span class="nm">VegNonVeg × Beats</span>
@@ -418,16 +413,32 @@ header .menu a + a { margin-left: 16px; }
       <span class="yr">2026</span>
       <span class="arrow">↗</span>
     </a></li>
-    <li><a class="row" href="#cart" data-img="media/cart-full.jpg" style="--cover:url(media/cart-full.jpg);--ar:1440/1920">
+    <li><a class="row" href="#nike" data-img="media/thumb-nike.jpg" style="--cover:url(media/thumb-nike.jpg);--ar:1424/1356">
       <span class="no">03</span>
-      <span class="nm">Music cart</span>
-      <span class="desc">A music band cart rebuilt as the sound system for a store opening.</span>
-      <span class="kd">Branding</span>
+      <span class="nm">Nike</span>
+      <span class="desc">A barber shop film for Nike, built around three of India’s women cricketers.</span></span>
+      <span class="kd">Campaign</span>
       <span class="yr">2026</span>
       <span class="arrow">↗</span>
     </a></li>
-    <li><a class="row" href="#idaaya" data-img="media/thumb-idaaya.jpg" style="--cover:url(media/thumb-idaaya.jpg);--ar:480/600">
+    <li><a class="row" href="#nba" data-img="media/thumb-nba.jpg" style="--cover:url(media/thumb-nba.jpg);--ar:4/5">
       <span class="no">04</span>
+      <span class="nm">NBA Style India</span>
+      <span class="desc">A baller’s guide to Delhi — where to dine, hoop and shop, with Dhruv Barman.</span></span>
+      <span class="kd">Campaign</span>
+      <span class="yr">2024</span>
+      <span class="arrow">↗</span>
+    </a></li>
+    <li><a class="row" href="#cart" data-img="media/cart-full.jpg" style="--cover:url(media/cart-full.jpg);--ar:1440/1920">
+      <span class="no">05</span>
+      <span class="nm">Music cart</span>
+      <span class="desc">A music band cart rebuilt as the sound system for a store opening.</span>
+      <span class="kd">Branding</span>
+      <span class="yr">2025</span>
+      <span class="arrow">↗</span>
+    </a></li>
+    <li><a class="row" href="#idaaya" data-img="media/thumb-idaaya.jpg" style="--cover:url(media/thumb-idaaya.jpg);--ar:480/600">
+      <span class="no">06</span>
       <span class="nm">Idaaya</span>
       <span class="desc">An Indian sipping rum from the Himalayas, the double a drawn as an ascent.</span>
       <span class="kd">Brand Identity</span>
@@ -435,55 +446,49 @@ header .menu a + a { margin-left: 16px; }
       <span class="arrow">↗</span>
     </a></li>
     <li><a class="row" href="#silver" data-img="media/thumb-silver.jpg" style="--cover:url(media/thumb-silver.jpg);--ar:480/600">
-      <span class="no">05</span>
+      <span class="no">07</span>
       <span class="nm">Silver Speciality Coffee</span>
       <span class="desc">Retro-futurism applied to coffee, carried down to the shape of the cup.</span>
       <span class="kd">Brand Identity</span>
       <span class="yr">2025</span>
       <span class="arrow">↗</span>
     </a></li>
-    <!-- hidden: bring back when the project page is ready
-    <li><span class="row todo">
-      <span class="no">06</span>
-      <span class="nm">Max 65<span class="tag">to add</span></span>
-      <span class="desc">Where only nature interrupts your workday.</span>
-      <span class="kd">Identity</span>
-      <span class="yr">2025</span>
-      <span class="arrow"></span>
-    </span></li>
-    -->
-    <!-- hidden: bring back when the project page is ready
-    <li><span class="row todo">
-      <span class="no">07</span>
-      <span class="nm">Anayu<span class="tag">to add</span></span>
-      <span class="desc">Cookbook design for Six Senses Vana.</span>
-      <span class="kd">Editorial</span>
-      <span class="yr">2026</span>
-      <span class="arrow"></span>
-    </span></li>
-    -->
-    <!-- hidden: bring back when the project page is ready
-    <li><span class="row todo">
+    <li><a class="row" href="#vnvtype" data-img="media/thumb-vnvtype.jpg" style="--cover:url(media/thumb-vnvtype.jpg);--ar:700/467">
       <span class="no">08</span>
-      <span class="nm">Posters<span class="tag">to add</span></span>
-      <span class="desc">Event posters — twenty years of Patta, and more.</span>
-      <span class="kd">Print, Posters</span>
-      <span class="yr">2025–26</span>
-      <span class="arrow"></span>
-    </span></li>
-    -->
-</ul>
-  <ul class="index off" id="list-playground">
-    <li><a class="row" href="#playground" data-img="media/thumb-playground.jpg" style="--cover:url(media/thumb-playground.jpg);--ar:480/600">
-      <span class="no">01</span>
-      <span class="nm">ISRO-reimagined</span>
-      <span class="desc">A monochrome identity refresh for the Indian Space Research Organisation.</span>
-      <span class="kd">Identity</span>
+      <span class="nm">VegNonVeg Typography</span>
+      <span class="desc">Lettering screen printed onto tote bags and stitched into the store’s denim sofas.</span></span>
+      <span class="kd">Typography</span>
       <span class="yr">2022</span>
       <span class="arrow">↗</span>
     </a></li>
+    <li><a class="row" href="#budweiser" data-img="media/thumb-budweiser.jpg" style="--cover:url(media/thumb-budweiser.jpg);--ar:560/700">
+      <span class="no">09</span>
+      <span class="nm">Budweiser Magnum Double Barrel</span>
+      <span class="desc">Whiskey crossed into the world of beer, through three creatives who work at an intersection.</span></span>
+      <span class="kd">Campaign</span>
+      <span class="yr">2023</span>
+      <span class="arrow">↗</span>
+    </a></li>
+    <li><a class="row" href="#isro" data-img="media/thumb-playground.jpg" style="--cover:url(media/thumb-playground.jpg);--ar:480/600">
+      <span class="no">10</span>
+      <span class="nm">ISRO-reimagined</span>
+      <span class="desc">A monochrome identity refresh for the Indian Space Research Organisation.</span>
+      <span class="kd">Brand Identity</span>
+      <span class="yr">2022</span>
+      <span class="arrow">↗</span>
+    </a></li>
+    <li><a class="row" href="#fae" data-img="media/thumb-fae.jpg" style="--cover:url(media/thumb-fae.jpg);--ar:1/1">
+      <span class="no">11</span>
+      <span class="nm">Fae Beauty</span>
+      <span class="desc">Video-game-inspired motion graphics for Brash and Glaws Gloss.</span></span>
+      <span class="kd">Campaign</span>
+      <span class="yr">2020–21</span>
+      <span class="arrow">↗</span>
+    </a></li>
+</ul>
+  <ul class="index off" id="list-playground">
     <li><a class="row" href="#posters" data-img="media/poster-74.jpg" style="--cover:url(media/poster-74.jpg);--ar:1349/1349">
-      <span class="no">02</span>
+      <span class="no">01</span>
       <span class="nm">Posters</span>
       <span class="desc">Posters for film, music, culture and gigs. Some commissioned, most not.</span>
       <span class="kd">Poster</span>
@@ -491,7 +496,7 @@ header .menu a + a { margin-left: 16px; }
       <span class="arrow">↗</span>
     </a></li>
     <li><a class="row" href="#typography" data-img="media/type-i.jpg" style="--cover:url(media/type-i.jpg);--ar:1080/1080">
-      <span class="no">03</span>
+      <span class="no">02</span>
       <span class="nm">Typography</span>
       <span class="desc">One letter a day for 36 days, each built in a different material.</span>
       <span class="kd">Typography</span>
@@ -536,7 +541,7 @@ header .menu a + a { margin-left: 16px; }
       <p><a href="https://www.instagram.com/p/DZfDPqAipTW/">Diet Sabya</a></p>
     </div>
   </div>
-  <div class="pager mono"><a href="#air-india">← Air India × Forest Essentials</a><a href="#cart">VegNonVeg Music cart →</a></div>
+  <div class="pager mono"><a href="#air-india">← Air India × Forest Essentials</a><a href="#nike">Nike →</a></div>
 </section>
 
 <!-- ============ MUSIC CART ============ -->
@@ -544,7 +549,7 @@ header .menu a + a { margin-left: 16px; }
   <div class="pmeta">
     <span class="nm">VegNonVeg Music cart</span>
     <span class="kd mono">Concept &amp; Set Design</span>
-    <span class="yr">2026</span>
+    <span class="yr">2025</span>
     <div class="copy">
       <p>VegNonVeg is India’s foremost sneaker and streetwear retailer. For the opening of its Hyderabad store the brand wanted an installation that existed nowhere else, built for the day rather than bought for it.</p>
       <p>The answer was the music cart. Across India and South&nbsp;Asia these carts are everywhere and belong to everyone. They announce, they celebrate, they are what gets wheeled out when people come together. India’s original portable speaker, in service long before anything was called that.</p>
@@ -570,7 +575,7 @@ header .menu a + a { margin-left: 16px; }
       <p><a href="https://frameweb.com/project/vegnonveg-flagship-store">Frame</a></p>
     </div>
   </div>
-  <div class="pager mono"><a href="#beats">← VegNonVeg × Beats</a><a href="#idaaya">Idaaya →</a></div>
+  <div class="pager mono"><a href="#budweiser">← Budweiser Magnum Double Barrel</a><a href="#isro">ISRO-reimagined →</a></div>
 </section>
 
 <!-- ============ AIR INDIA ============ -->
@@ -624,10 +629,10 @@ header .menu a + a { margin-left: 16px; }
   <div class="grid">
     <figure class="item"><div class="media" style="aspect-ratio:4/5"><img loading="eager" fetchpriority="high" decoding="async" src="media/idaaya-1.jpg" width="1080" height="1350" alt="Idaaya wordmark stacked vertically over a mountain line on green"></div></figure>
     <figure class="item"><div class="media" style="aspect-ratio:4/5"><img loading="eager" fetchpriority="high" decoding="async" src="media/idaaya-3.jpg" width="1600" height="2000" alt="Motion-blurred Idaaya bottle and glass"></div></figure>
-    <figure class="item"><div class="media" style="aspect-ratio:9/16"><video muted loop playsinline preload="none" poster="media/idaaya-2-poster.jpg" aria-label="A glass of Idaaya rum over ice"><source src="media/idaaya-2.mp4" type="video/mp4"></video></div></figure>
-    <figure class="item"><div class="media" style="aspect-ratio:9/16"><video muted loop playsinline preload="none" poster="media/idaaya-5-poster.jpg" aria-label="Rum being poured into a cut glass"><source src="media/idaaya-5.mp4" type="video/mp4"></video></div></figure>
-    <figure class="item"><div class="media" style="aspect-ratio:704/786"><video muted loop playsinline preload="none" poster="media/idaaya-4-poster.jpg" aria-label="Three Idaaya bottles in low light"><source src="media/idaaya-4.mp4" type="video/mp4"></video></div></figure>
-    <figure class="item"><div class="media" style="aspect-ratio:704/786"><video muted loop playsinline preload="none" poster="media/idaaya-7-poster.jpg" aria-label="Idaaya bottle in its opening green box"><source src="media/idaaya-7.mp4" type="video/mp4"></video></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:9/16"><video muted loop playsinline preload="metadata" poster="media/idaaya-2-poster.jpg" aria-label="A glass of Idaaya rum over ice"><source src="media/idaaya-2.mp4" type="video/mp4"></video></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:9/16"><video muted loop playsinline preload="metadata" poster="media/idaaya-5-poster.jpg" aria-label="Rum being poured into a cut glass"><source src="media/idaaya-5.mp4" type="video/mp4"></video></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:704/786"><video muted loop playsinline preload="metadata" poster="media/idaaya-4-poster.jpg" aria-label="Three Idaaya bottles in low light"><source src="media/idaaya-4.mp4" type="video/mp4"></video></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:704/786"><video muted loop playsinline preload="metadata" poster="media/idaaya-7-poster.jpg" aria-label="Idaaya bottle in its opening green box"><source src="media/idaaya-7.mp4" type="video/mp4"></video></div></figure>
     <figure class="item full"><div class="media oneview"><img loading="lazy" decoding="async" src="media/idaaya-6.jpg" width="1600" height="900" alt="Black and white mountain range with the words Keep Seeking"></div></figure>
     <figure class="item full"><div class="media" style="aspect-ratio:4/5"><img loading="lazy" decoding="async" src="media/idaaya-9.jpg" width="1080" height="1350" alt="Hand holding an Idaaya bottle against the light"></div></figure>
   </div>
@@ -644,7 +649,7 @@ header .menu a + a { margin-left: 16px; }
       <p><a href="https://www.idaayaspirits.com/">idaayaspirits.com</a></p>
     </div>
   </div>
-  <div class="pager mono"><a href="#cart">← VegNonVeg Music cart</a><a href="#silver">Silver Speciality Coffee →</a></div>
+  <div class="pager mono"><a href="#isro">← ISRO-reimagined</a><a href="#silver">Silver Speciality Coffee →</a></div>
 </section>
 
 <!-- ============ SILVER ============ -->
@@ -686,11 +691,11 @@ header .menu a + a { margin-left: 16px; }
       <p><a href="https://elledecor.in/silver-specialty-coffee-hyderabad/">Elle Decor India</a></p>
     </div>
   </div>
-  <div class="pager mono"><a href="#idaaya">← Idaaya</a><a href="#playground">ISRO-reimagined →</a></div>
+  <div class="pager mono"><a href="#idaaya">← Idaaya</a><a href="#vnvtype">VegNonVeg Typography →</a></div>
 </section>
 
 <!-- ============ ISRO / PLAYGROUND ============ -->
-<section class="view" id="v-playground">
+<section class="view" id="v-isro">
   <div class="pmeta">
     <span class="nm">ISRO-reimagined</span>
     <span class="kd mono">Identity, Self-Initiated</span>
@@ -717,7 +722,7 @@ header .menu a + a { margin-left: 16px; }
       <p class="dim">Self-initiated</p>
     </div>
   </div>
-  <div class="pager mono"><a href="#silver">← Silver Speciality Coffee</a><a href="#posters">Posters →</a></div>
+  <div class="pager mono"><a href="#cart">← VegNonVeg Music cart</a><a href="#idaaya">Idaaya →</a></div>
 </section>
 
 <section class="view" id="v-posters">
@@ -743,7 +748,7 @@ header .menu a + a { margin-left: 16px; }
       <p class="dim">Self-initiated, except the Patta poster</p>
     </div>
   </div>
-  <div class="pager mono"><a href="#playground">← ISRO-reimagined</a><a href="#typography">Typography →</a></div>
+  <div class="pager mono"><a href="#fae">← Fae Beauty</a><a href="#typography">Typography →</a></div>
 </section>
 
 <section class="view" id="v-typography">
@@ -776,6 +781,160 @@ header .menu a + a { margin-left: 16px; }
 </section>
 
 <!-- ============ INFO ============ -->
+<section class="view" id="v-nike">
+  <div class="pmeta">
+    <span class="nm">Nike</span>
+    <span class="kd mono">Film &amp; Art Direction</span>
+    <span class="yr">2026</span>
+    <div class="copy">
+      <p>Nike wanted a&nbsp;reactive film celebrating the Indian women’s cricket team’s victory in the Asia&nbsp;Cup, built around three players from its roster: Shafali&nbsp;Verma, Jemimah&nbsp;Rodrigues and Radha&nbsp;Yadav.</p>
+      <p>It is set in a&nbsp;barber shop. A&nbsp;girl walks into Champions Hair Saloon, points at a&nbsp;portrait on the wall, and walks out with Shafali’s mullet. Outside, a&nbsp;line is already waiting for the same cut.</p>
+      <p>Five details point to the three players: the number on the sign, the pendant at her neck, the colour of the cape, the tattoo on the barber’s forearm, the hat on the next person in line. The film leaves them for the viewer to find.</p>
+      <p>The rule set for it was that these athletes are not waiting for a&nbsp;seat at the table. Nothing centred on men, no sap, nothing spelt out — quick, clever and high impact. Those who get it, get it.</p>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="duo">
+      <figure class="item"><div class="media" style="aspect-ratio:9/16"><video muted loop playsinline preload="metadata" poster="media/nike-film-poster.jpg" aria-label="Nike online film"><source src="media/nike-film.mp4" type="video/mp4"></video></div></figure>
+      <div class="stack">
+        <figure class="item"><div class="media" style="aspect-ratio:1800/1342"><img loading="eager" fetchpriority="high" decoding="async" src="media/nike-1.jpg" width="1800" height="1342" alt="Believe Hustle Achieve, tattooed on the barber’s forearm"></div></figure>
+        <figure class="item"><div class="media" style="aspect-ratio:1800/1342"><img loading="eager" fetchpriority="high" decoding="async" src="media/nike-2.jpg" width="1800" height="1342" alt="Still from the Nike film"></div></figure>
+      </div>
+    </div>
+    <figure class="item full"><div class="media" style="aspect-ratio:1798/1370"><img loading="lazy" decoding="async" src="media/nike-3.jpg" width="1798" height="1370" alt="Still from the Nike film"></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:1800/1335"><img loading="lazy" decoding="async" src="media/nike-4.jpg" width="1800" height="1335" alt="Still from the Nike film"></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:1800/1338"><img loading="lazy" decoding="async" src="media/nike-5.jpg" width="1800" height="1338" alt="Still from the Nike film"></div></figure>
+    <figure class="item full"><div class="media" style="aspect-ratio:1424/1356"><img loading="lazy" decoding="async" src="media/nike-7.jpg" width="1424" height="1356" alt="Still from the Nike film"></div></figure>
+  </div>
+  <div class="sect">
+    <span class="lbl mono">Credits</span>
+    <div class="body">
+      <p>Idea and art direction by Saumya Trivedi</p>
+      <p class="dim">Made at The Brewhouse</p>
+    </div>
+  </div>
+  <div class="sect">
+    <span class="lbl mono">Link</span>
+    <div class="body">
+      <p><a href="https://www.instagram.com/p/DdlXX5sIZSO/?hl=en">Nike Global</a></p>
+    </div>
+  </div>
+  <div class="pager mono"><a href="#beats">← VegNonVeg × Beats</a><a href="#nba">NBA Style India →</a></div>
+</section>
+
+<section class="view" id="v-nba">
+  <div class="pmeta">
+    <span class="nm">NBA Style India</span>
+    <span class="kd mono">Campaign, Film &amp; Graphics</span>
+    <span class="yr">2024</span>
+    <div class="copy">
+      <p>A&nbsp;city guide to Delhi, proposed to NBA Style India as part of their social media strategy for the country and made with Dhruv&nbsp;Barman, a&nbsp;basketballer who knows the city. The aim was to show its street culture from a&nbsp;baller’s point of view — where to dine, where to hoop, where to shop.</p>
+      <p>The graphic language came off the court itself, built from the lines, keys and arcs of the markings. Every location in the guide was given an icon of its own, and the films were packaged in that system, with motion graphics carrying the viewer between stops.</p>
+    </div>
+  </div>
+  <div class="grid">
+    <figure class="item"><div class="media" style="aspect-ratio:9/16"><video muted loop playsinline preload="metadata" poster="media/nba-film-1-poster.jpg" aria-label="NBA Style India city guide film 1"><source src="media/nba-film-1.mp4" type="video/mp4"></video></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:9/16"><video muted loop playsinline preload="metadata" poster="media/nba-film-2-poster.jpg" aria-label="NBA Style India city guide film 2"><source src="media/nba-film-2.mp4" type="video/mp4"></video></div></figure>
+    <figure class="item full"><div class="media" style="aspect-ratio:4/5"><img loading="eager" fetchpriority="high" decoding="async" src="media/nba-1.jpg" width="1280" height="1600" alt="NBA Style India campaign still"></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:4/5"><img loading="lazy" decoding="async" src="media/nba-3.jpg" width="1280" height="1600" alt="NBA Style India campaign still"></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:4/5"><img loading="lazy" decoding="async" src="media/nba-4.jpg" width="1280" height="1600" alt="NBA Style India campaign still"></div></figure>
+    <figure class="item full"><div class="media" style="aspect-ratio:4/5"><img loading="eager" fetchpriority="high" decoding="async" src="media/nba-2.jpg" width="1280" height="1600" alt="NBA Style India campaign still"></div></figure>
+  </div>
+  <div class="sect">
+    <span class="lbl mono">Credits</span>
+    <div class="body">
+      <p>Idea, concept, art direction, iconography and motion graphics by Saumya Trivedi</p>
+      <p>Featuring Dhruv Barman</p>
+      <p class="dim">Made at The Brewhouse</p>
+    </div>
+  </div>
+  <div class="pager mono"><a href="#nike">← Nike</a><a href="#budweiser">Budweiser Magnum Double Barrel →</a></div>
+</section>
+
+<section class="view" id="v-budweiser">
+  <div class="pmeta">
+    <span class="nm">Budweiser Magnum Double Barrel</span>
+    <span class="kd mono">Campaign, Film &amp; Graphics</span>
+    <span class="yr">2023</span>
+    <div class="copy">
+      <p>Budweiser Magnum Double&nbsp;Barrel is a&nbsp;whiskey blended across two continents: corn whiskey from Kentucky with an Indian single malt, aged in first-fill American oak.</p>
+      <p>The campaign took that blend as its subject. New things happen when different influences collide, so the films went looking for creatives whose own work sits at an intersection, and followed each of them making a&nbsp;custom Magnum object out of it.</p>
+      <p>Bhavya&nbsp;Ramesh makes jewellery that bridges Indian and global, traditional and modern, and conforms to no gender. With her the object was a&nbsp;bangle flask — whisky at a&nbsp;festival or a&nbsp;party, worn as a&nbsp;fashion statement. The other two were made with Vijay&nbsp;Singh, founder of Rajputana&nbsp;Customs, and the musician Tribemama&nbsp;Marykali.</p>
+      <p>The look moves whiskey into the room where beer usually sits: casual, daytime, documentary. Shot at each creative’s own workspace, handheld and close in, imperfect angles, a&nbsp;mix of grain and digital.</p>
+    </div>
+  </div>
+  <div class="grid">
+    <figure class="item"><div class="media" style="aspect-ratio:4/5"><img loading="eager" fetchpriority="high" decoding="async" src="media/bud-1.jpg" width="1280" height="1600" alt="Budweiser Magnum Double Barrel campaign still"></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:4/5"><img loading="lazy" decoding="async" src="media/bud-5.jpg" width="1280" height="1600" alt="Budweiser Magnum Double Barrel campaign still"></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:608/1080"><video muted loop playsinline preload="metadata" poster="media/bud-film-poster.jpg" aria-label="Budweiser Magnum Double Barrel film, featuring Bhavya Ramesh"><source src="media/bud-film.mp4" type="video/mp4"></video></div></figure>
+    <figure class="item stretch"><div class="media" style="aspect-ratio:4/5"><img loading="lazy" decoding="async" src="media/bud-3.jpg" width="1280" height="1600" alt="Budweiser Magnum Double Barrel campaign still"></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:4/5"><img loading="lazy" decoding="async" src="media/bud-4.jpg" width="1280" height="1600" alt="Budweiser Magnum Double Barrel campaign still"></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:4/5"><img loading="eager" fetchpriority="high" decoding="async" src="media/bud-2.jpg" width="1280" height="1600" alt="Budweiser Magnum Double Barrel campaign still"></div></figure>
+  </div>
+  <div class="sect">
+    <span class="lbl mono">Credits</span>
+    <div class="body">
+      <p>Art direction and motion graphics by Saumya Trivedi</p>
+      <p>Directed by Sarthak Cheema</p>
+      <p class="dim">Made at The Brewhouse</p>
+    </div>
+  </div>
+  <div class="pager mono"><a href="#nba">← NBA Style India</a><a href="#cart">VegNonVeg Music cart →</a></div>
+</section>
+
+<section class="view" id="v-vnvtype">
+  <div class="pmeta">
+    <span class="nm">VegNonVeg Typography</span>
+    <span class="kd mono">Typography &amp; Lettering</span>
+    <span class="yr">2022</span>
+    <div class="copy">
+      <p>VegNonVeg is India’s foremost sneaker and streetwear retailer. The brief was a&nbsp;letterform of its own, drawn with the irreverence of the brands on its shelves rather than the neutrality of a&nbsp;shop.</p>
+      <p>The type was then put where type usually isn’t. Screen printed across the store’s tote bags, and stitched into the denim upholstery of the sofas inside the store.</p>
+    </div>
+  </div>
+  <div class="grid">
+    <figure class="item full"><div class="media" style="aspect-ratio:3/2"><img loading="eager" fetchpriority="high" decoding="async" src="media/vnvtype-5.jpg" width="1440" height="960" alt="VegNonVeg lettering"></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:4/5"><img loading="lazy" decoding="async" src="media/vnvtype-3.jpg" width="1284" height="1600" alt="VegNonVeg lettering applied"></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:4/5"><img loading="lazy" decoding="async" src="media/vnvtype-4.jpg" width="1284" height="1600" alt="VegNonVeg lettering applied"></div></figure>
+    <figure class="item full"><div class="media" style="aspect-ratio:1/1"><img loading="eager" fetchpriority="high" decoding="async" src="media/vnvtype-1.jpg" width="1440" height="1440" alt="VegNonVeg lettering"></div></figure>
+  </div>
+  <div class="sect">
+    <span class="lbl mono">Credits</span>
+    <div class="body">
+      <p>Typography and lettering by Saumya Trivedi</p>
+      <p><p class="dim">Made at The Brewhouse</p></p>
+    </div>
+  </div>
+  <div class="pager mono"><a href="#silver">← Silver Speciality Coffee</a><a href="#fae">Fae Beauty →</a></div>
+</section>
+
+<section class="view" id="v-fae">
+  <div class="pmeta">
+    <span class="nm">Fae Beauty</span>
+    <span class="kd mono">Motion Graphics &amp; Campaign</span>
+    <span class="yr">2020–21</span>
+    <div class="copy">
+      <p>Fae Beauty is one of India’s fastest-growing beauty startups, and one of the most talked about. The name stands for free and equal beauty.</p>
+      <p>The work was graphics and motion for the Brash campaign, and a&nbsp;motion piece introducing the three colour variants of Glaws&nbsp;Gloss. Both took their cues from video games, which turned the usual run of product information into something worth watching.</p>
+    </div>
+  </div>
+  <div class="grid">
+    <figure class="item"><div class="media" style="aspect-ratio:1/1"><img loading="eager" fetchpriority="high" decoding="async" src="media/fae-1.jpg" width="1600" height="1600" alt="Fae Beauty campaign exploration"></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:1/1"><img loading="eager" fetchpriority="high" decoding="async" src="media/fae-2.jpg" width="1600" height="1600" alt="Fae Beauty campaign exploration"></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:1/1"><video muted loop playsinline preload="metadata" poster="media/fae-film-1-poster.jpg" aria-label="Fae Beauty motion piece"><source src="media/fae-film-1.mp4" type="video/mp4"></video></div></figure>
+    <figure class="item"><div class="media" style="aspect-ratio:1/1"><video muted loop playsinline preload="metadata" poster="media/fae-film-2-poster.jpg" aria-label="Fae Beauty motion piece"><source src="media/fae-film-2.mp4" type="video/mp4"></video></div></figure>
+    <figure class="item full centred"><div class="media" style="aspect-ratio:1/1"><img loading="lazy" decoding="async" src="media/fae-anim.gif" style="transform:scale(1.05)" alt="Fae Beauty animation"></div></figure>
+  </div>
+  <div class="sect">
+    <span class="lbl mono">Credits</span>
+    <div class="body">
+      <p>Motion design, typography and illustration by Saumya Trivedi</p>
+      <p><span class="dim">In-house at Fae Beauty</span></p>
+    </div>
+  </div>
+  <div class="pager mono"><a href="#vnvtype">← VegNonVeg Typography</a><a href="#posters">Posters →</a></div>
+</section>
+
 <section class="view" id="v-info">
   <div class="infohead mono">Information</div>
   <div class="isect">
@@ -814,11 +973,11 @@ header .menu a + a { margin-left: 16px; }
 </section>
 
 <div class="clock mono" id="clock">00:00:00</div>
-<div class="copyright mono">© Saumya Trivedi, 2026</div>
+<div class="copyright mono">© Saumya Trivedi, 2026<span class="cr-long"> — all images belong to their respective owners</span></div>
 
 <script>
 (function () {
-  var views = ['index', 'beats', 'cart', 'air-india', 'idaaya', 'silver', 'playground', 'posters', 'typography', 'info'];
+  var views = ['index', 'air-india', 'beats', 'nike', 'nba', 'budweiser', 'cart', 'isro', 'idaaya', 'silver', 'vnvtype', 'fae', 'posters', 'typography', 'info'];
 
   function show() {
     var h = (location.hash || '#index').slice(1);
@@ -828,10 +987,29 @@ header .menu a + a { margin-left: 16px; }
       if (el) el.classList.toggle('on', v === h);
     });
     window.scrollTo(0, 0);
-    document.querySelectorAll('#v-' + h + ' video').forEach(function (vd) {
-      vd.play && vd.play().catch(function () {});
+    armVideos();
+  }
+  /* play videos while they are on screen, pause when they leave; click to unmute */
+  var vio = ('IntersectionObserver' in window) ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      var v = e.target;
+      if (e.isIntersecting) { v.play && v.play().catch(function () {}); }
+      else if (v.muted) { v.pause && v.pause(); }
+    });
+  }, { threshold: 0.25 }) : null;
+  function armVideos() {
+    document.querySelectorAll('.view.on .media video').forEach(function (v) {
+      if (vio && !v.dataset.armed) { v.dataset.armed = '1'; vio.observe(v); }
+      if (!vio) { v.play && v.play().catch(function () {}); }
     });
   }
+  document.addEventListener('click', function (e) {
+    var v = e.target.closest && e.target.closest('.media video');
+    if (!v) return;
+    if (v.muted) { v.muted = false; v.controls = true; v.play && v.play().catch(function () {}); }
+    else { v.muted = true; v.controls = false; }
+  });
+
   window.addEventListener('hashchange', show);
   show();
 
