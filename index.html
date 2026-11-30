@@ -45,9 +45,11 @@
   --amber: #c98a1b;
   --serif: "ABC Areal", Helvetica, Arial, sans-serif;
   --mono: "ABC Areal Mono", "Courier New", monospace;
-  --fs: 13px;
+  --fs: 15.6px;
   --lh: 1.25;
   --pad: 16px;
+  --rowcols: 0.77fr 1.66fr 5.23fr 1.40fr 0.89fr 14px;
+  --rowgap: 28px;
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { background: var(--bg); }
@@ -153,10 +155,13 @@ header .menu a + a { margin-left: 16px; }
   font-family: var(--mono);
   text-transform: uppercase;
   padding: 2.8em var(--pad) 1.6em;
-  display: flex;
-  gap: 28px;
+  display: grid;
+  grid-template-columns: var(--rowcols);
+  gap: var(--rowgap);
 }
 .filters button {
+  justify-self: start;
+  text-align: left;
   font: inherit;
   text-transform: inherit;
   color: var(--ink85);
@@ -173,8 +178,8 @@ header .menu a + a { margin-left: 16px; }
 .index.off { display: none; }
 .row {
   display: grid;
-  grid-template-columns: 56px 250px 1fr 235px 70px 24px;
-  gap: 28px;
+  grid-template-columns: var(--rowcols);
+  gap: var(--rowgap);
   align-items: start;
   padding: 14px var(--pad);
   border-top: 1px solid var(--rule);
@@ -280,16 +285,20 @@ header .menu a + a { margin-left: 16px; }
   font-family: var(--mono);
 }
 
+/* desktop only (>1280): index type a further 10% */
+@media (min-width: 1281px) {
+  #v-index { font-size: calc(var(--fs) * 1.1); }
+  #v-index .row { padding-block: 20.16px; }
+  #v-index .row .desc { max-width: 110ch; }
+}
 /* responsive — laptop (≤1280) */
 @media (max-width: 1280px) {
-  :root { --fs: 10px; }
-  .row { grid-template-columns: 40px 170px 1fr 150px 48px 18px; gap: 18px; }
+  :root { --fs: 12px; --rowgap: 18px; }
   .pmeta, .sect { grid-template-columns: 1fr 1.4fr 0.5fr 2.6fr; gap: 18px; }
 }
 /* iPad (≤1023) */
 @media (max-width: 1023px) {
-  :root { --fs: 11px; }
-  .row { grid-template-columns: 32px 150px 1fr 110px 40px; gap: 14px; }
+  :root { --fs: 11px; --rowcols: 32px 150px 1fr 110px 40px; --rowgap: 14px; }
   .row .arrow { display: none; }
   .pmeta {
     grid-template-columns: 1.2fr 1fr 0.5fr;
@@ -358,7 +367,7 @@ header .menu a + a { margin-left: 16px; }
   }
   .index .row, .index li:last-child .row { border-top: 0; border-bottom: 0; }
   .index .row .kd, .index .row .yr { display: none; }
-  .filters { justify-content: space-between; padding-top: 3.2vh; padding-bottom: 2.8em; }
+  .filters { display: flex; justify-content: space-between; padding-top: 3.2vh; padding-bottom: 2.8em; }
 }
 
 /* no hover capability: never show the floating cover */
@@ -502,10 +511,9 @@ header .menu a + a { margin-left: 16px; }
     <span class="kd mono">Product, Packaging &amp; AD</span>
     <span class="yr">2026</span>
     <div class="copy">
-      <p>VegNonVeg is India’s foremost sneaker and streetwear retailer. Beats is Apple’s audio brand. The two partnered on a&nbsp;limited edition of the Beats&nbsp;Studio&nbsp;Pro: twenty&nbsp;pairs, never to be sold, never to be produced again. The question was how to put Indian sound culture on a&nbsp;pair of headphones and keep it contemporary.</p>
-      <p>The answer came from jewellery. The silver bead work of the Sindh&nbsp;region is unusual in that it is as much a&nbsp;sound as an object, the beads speaking against each other as the wearer moves. The headphones were imagined as a&nbsp;piece of that jewellery, something the cool kids of today could wear as an ode to Indian culture rather than a&nbsp;gadget they happened to own.</p>
-      <p>A signature ring of silver beads was built around the Beats&nbsp;logo, and the shell finished in a&nbsp;black oxidised patina drawn from aged silver.</p>
-      <p>The art direction looked to designers who have given the silver-wearing communities a&nbsp;perspective of their own, Jean&nbsp;Paul&nbsp;Gaultier among them, and took that somewhere else. The photography reads like something from the&nbsp;1800s carrying entirely contemporary forms.</p>
+      <p>VegNonVeg is India’s foremost sneaker and streetwear retailer. Beats is Apple’s audio brand. The two partnered on the Beats&nbsp;Studio&nbsp;Pro, and the brief was to put Indian sound culture on a&nbsp;pair of headphones and keep it contemporary.</p>
+      <p>The silver bead work of the Sindh&nbsp;region is unusual in that it is as much a&nbsp;sound as an object, the beads speaking against each other as the wearer moves. The headphones were imagined as a&nbsp;piece of that jewellery, something the cool kids of today could wear as an ode to Indian culture rather than a&nbsp;gadget they happened to own. A signature ring of silver beads was built around the Beats&nbsp;logo, and the shell finished in a&nbsp;black oxidised patina drawn from aged silver. The art direction looked to designers who have given the silver-wearing communities a&nbsp;perspective of their own, Jean&nbsp;Paul&nbsp;Gaultier among them, and took that somewhere else. The photography reads like something from the&nbsp;1800s carrying entirely contemporary forms.</p>
+<p>Limited edition, not for sale. Twenty&nbsp;pairs, seeded to the country’s most influential cultural roster — Diya&nbsp;Joukani, Shubman&nbsp;Gill, Anand&nbsp;Ahuja and Sonam&nbsp;Kapoor among them.</p>
     </div>
   </div>
   <div class="grid">
@@ -543,6 +551,7 @@ header .menu a + a { margin-left: 16px; }
       <p>VegNonVeg is India’s foremost sneaker and streetwear retailer. For the opening of its Hyderabad store the brand wanted an installation that existed nowhere else, built for the day rather than bought for it.</p>
       <p>The answer was the music cart. Across India and South&nbsp;Asia these carts are everywhere and belong to everyone. They announce, they celebrate, they are what gets wheeled out when people come together. India’s original portable speaker, in service long before anything was called that.</p>
       <p>Sign painter Kafeel was commissioned to paint one, working to direction, and the cart was built out with loudspeaker horns in place of speakers and VegNonVeg&nbsp;Band lettered across the front like a&nbsp;band’s name. What arrived at the opening was less a&nbsp;sound system than an&nbsp;artifact.</p>
+<p>Built for the Hyderabad store opening, and covered by Frame and The Voice of Fashion.</p>
     </div>
   </div>
   <div class="grid">
@@ -576,8 +585,8 @@ header .menu a + a { margin-left: 16px; }
     <div class="copy">
       <p>Air&nbsp;India is India’s flag carrier. Forest&nbsp;Essentials is the country’s pioneering luxury Ayurveda house. The two partnered on a&nbsp;set of amenity kits for first and business class. Each cabin was given its own concept, and each concept had to be inherently Indian, drawn from the long history both brands are built on.</p>
       <p>The business class kit takes the Navratna as its concept. The nine gems hold a particular place in Indian culture, where each stone carries a different auspicious energy and is worn to protect and to guide. The pouch is shaped from the&nbsp;jharokha&nbsp;window in Air&nbsp;India’s design system, so the silhouette belongs to the airline before it belongs to the kit. Nine&nbsp;Pantones were identified against the nine stones and dyed into PU&nbsp;leather, giving the kit a colourway for each gem.</p>
-      <p>The first class kit draws on Gond&nbsp;art. Of the Indian folk forms, Gond felt the most contemporary in its thinking, and its artists have repeatedly depicted planes and flying objects in a perspective found nowhere else. Gond&nbsp;artist Dwarka&nbsp;Paraste was commissioned to make original artwork for Air&nbsp;India: a large bird carrying smaller birds inside it, the aircraft drawn as a&nbsp;creature holding all of its passengers. The illustration is embossed tone on tone into the PU&nbsp;leather. The kit runs in two&nbsp;colourways, Ivory&nbsp;Cream on flights leaving India and Antique&nbsp;White on flights coming back.</p>
-      <p>Custom zip pullers were produced for both cabins, and every product inside the kit was branded as a&nbsp;collaboration&nbsp;between&nbsp;the&nbsp;two&nbsp;brands.</p>
+      <p>The first class kit draws on Gond&nbsp;art. Of the Indian folk forms, Gond felt the most contemporary in its thinking, and its artists have repeatedly depicted planes and flying objects in a perspective found nowhere else. Gond&nbsp;artist Dwarka&nbsp;Paraste was commissioned to make original artwork for Air&nbsp;India: a large bird carrying smaller birds inside it, the aircraft drawn as a&nbsp;creature holding all of its passengers. The illustration is embossed tone on tone into the PU&nbsp;leather. The kit runs in two&nbsp;colourways, Ivory&nbsp;Cream on flights leaving India and Antique&nbsp;White on flights coming back. Custom zip pullers were produced for both cabins, and every product inside was branded as a&nbsp;collaboration&nbsp;between&nbsp;the&nbsp;two&nbsp;brands.</p>
+<p>The kits are in service in first and business class on Air&nbsp;India’s long-haul flights.</p>
     </div>
   </div>
   <div class="grid">
@@ -611,8 +620,8 @@ header .menu a + a { margin-left: 16px; }
     <div class="copy">
       <p>Idaaya is an Indian sipping rum made against the backdrop of the Himalayas, built to put India's own heritage of spirit-making in front of a global audience. The identity had to hold two things at once: the spiritual gravity the Himalayas carry, and an ancient Indian ingredient re-engineered into something you sip slowly.</p>
       <p>The rum itself carries both. Pure Indian rum blended with a&nbsp;twelve-year-old rum aged in bourbon casks, made with water from the snow-capped Himalayas, and blended in sal&nbsp;wood casks through the Solera&nbsp;system, sal being native to the Himalayan region of India.</p>
-      <p>The logotype sets the double&nbsp;a of Idaaya as a&nbsp;single two-tiered A, so the name is read as an ascent before it is read as a&nbsp;word. It sits in a&nbsp;45-degree copper bevel on both the bottle and the monocarton.</p>
-      <p>The bottle carries a&nbsp;fluted pattern drawn for the brand from the range itself. The monocarton runs in a&nbsp;forest green for the flora of the Himalayas, with a&nbsp;rising sun tracing the silhouette of the mountains behind the name, so bottle and carton read as one object when they stand together.</p>
+      <p>The logotype sets the double&nbsp;a of Idaaya as a&nbsp;single two-tiered A, so the name is read as an ascent before it is read as a&nbsp;word. It sits in a&nbsp;45-degree copper bevel on both the bottle and the monocarton. The bottle carries a&nbsp;fluted pattern drawn for the brand from the range itself. The monocarton runs in a&nbsp;forest green for the flora of the Himalayas, with a&nbsp;rising sun tracing the silhouette of the mountains behind the name, so bottle and carton read as one object when they stand together.</p>
+<p>The rum is on duty-free shelves at international airports.</p>
     </div>
   </div>
   <div class="grid">
@@ -650,8 +659,8 @@ header .menu a + a { margin-left: 16px; }
     <div class="copy">
       <p>Silver is a&nbsp;specialty coffee house. The brief asked for a&nbsp;design system that was retro-futurist and spare, built on Silver as the examination of how things work, turned on coffee.</p>
       <p>The name was chosen for the future it points at. Silver is the colour of progress and of invention, and it sets the brand forward rather than in the warmth coffee usually reaches for.</p>
-      <p>That examination runs the length of the business. It is in the sourcing, with beans picked from across India, and in the brewing, and it carries as far as the vessel. The origami cups were studied for what each form does to the drink, so that body, balance and aroma each have a&nbsp;shape that brings them forward.</p>
-      <p>The logotype is drawn retro-futurist, and the typefaces set around it carry the same reading through the rest of the brand.</p>
+      <p>That examination runs the length of the business. It is in the sourcing, with beans picked from across India, and in the brewing, and it carries as far as the vessel. The origami cups were studied for what each form does to the drink, so that body, balance and aroma each have a&nbsp;shape that brings them forward. The logotype is drawn retro-futurist, and the typefaces set around it carry the same reading through the rest of the brand.</p>
+<p>The branding system is in use.</p>
     </div>
   </div>
   <div class="grid">
@@ -776,10 +785,10 @@ header .menu a + a { margin-left: 16px; }
     <span class="kd mono">Film &amp; Art Direction</span>
     <span class="yr">2026</span>
     <div class="copy">
-      <p>Nike wanted a&nbsp;reactive film celebrating the Indian women’s cricket team’s victory in the Asia&nbsp;Cup, built around three players from its roster: Shafali&nbsp;Verma, Jemimah&nbsp;Rodrigues and Radha&nbsp;Yadav.</p>
-      <p>It is set in a&nbsp;barber shop. A&nbsp;girl walks into Champions Hair Saloon, points at a&nbsp;portrait on the wall, and walks out with Shafali’s mullet. Outside, a&nbsp;line is already waiting for the same cut.</p>
-      <p>Five details point to the three players: the number on the sign, the pendant at her neck, the colour of the cape, the tattoo on the barber’s forearm, the hat on the next person in line. The film leaves them for the viewer to find.</p>
-      <p>The rule set for it was that these athletes are not waiting for a&nbsp;seat at the table. Nothing centred on men, no sap, nothing spelt out — quick, clever and high impact. Those who get it, get it.</p>
+      <p>Nike wanted a&nbsp;reactive film to celebrate the Indian women’s cricket team’s victory in the Asia&nbsp;Cup, built around three players from its roster: Shafali&nbsp;Verma, Jemimah&nbsp;Rodrigues and Radha&nbsp;Yadav.</p>
+      <p>One rule governed it: these athletes are not waiting for a&nbsp;seat at the table. Nothing centred on men, no sap, nothing spelt out. Quick, clever and high impact — those who get it, get it.</p>
+      <p>The film is set in a&nbsp;barber shop. A&nbsp;girl walks into Champions Hair Saloon, points at a&nbsp;portrait on the wall, and walks out with Shafali’s mullet. Outside, a&nbsp;line is already waiting for the same cut.</p>
+<p>The film was released on Nike&nbsp;Global.</p>
     </div>
   </div>
   <div class="grid">
@@ -819,6 +828,7 @@ header .menu a + a { margin-left: 16px; }
     <div class="copy">
       <p>A&nbsp;city guide to Delhi, proposed to NBA Style India as part of their social media strategy for the country and made with Dhruv&nbsp;Barman, a&nbsp;basketballer who knows the city. The aim was to show its street culture from a&nbsp;baller’s point of view — where to dine, where to hoop, where to shop.</p>
       <p>The graphic language came off the court itself, built from the lines, keys and arcs of the markings. Every location in the guide was given an icon of its own, and the films were packaged in that system, with motion graphics carrying the viewer between stops.</p>
+<p>The guide ran across NBA Style India’s channels.</p>
     </div>
   </div>
   <div class="grid">
@@ -848,8 +858,8 @@ header .menu a + a { margin-left: 16px; }
     <div class="copy">
       <p>Budweiser Magnum Double&nbsp;Barrel is a&nbsp;whiskey blended across two continents: corn whiskey from Kentucky with an Indian single malt, aged in first-fill American oak.</p>
       <p>The campaign took that blend as its subject. New things happen when different influences collide, so the films went looking for creatives whose own work sits at an intersection, and followed each of them making a&nbsp;custom Magnum object out of it.</p>
-      <p>Bhavya&nbsp;Ramesh makes jewellery that bridges Indian and global, traditional and modern, and conforms to no gender. With her the object was a&nbsp;bangle flask — whisky at a&nbsp;festival or a&nbsp;party, worn as a&nbsp;fashion statement. The other two were made with Vijay&nbsp;Singh, founder of Rajputana&nbsp;Customs, and the musician Tribemama&nbsp;Marykali.</p>
-      <p>The look moves whiskey into the room where beer usually sits: casual, daytime, documentary. Shot at each creative’s own workspace, handheld and close in, imperfect angles, a&nbsp;mix of grain and digital.</p>
+      <p>Bhavya&nbsp;Ramesh makes jewellery that bridges Indian and global, traditional and modern, and conforms to no gender. With her the object was a&nbsp;bangle flask — whisky at a&nbsp;festival or a&nbsp;party, worn as a&nbsp;fashion statement. The other two were made with Vijay&nbsp;Singh, founder of Rajputana&nbsp;Customs, and the musician Tribemama&nbsp;Marykali. The look moves whiskey into the room where beer usually sits: casual, daytime, documentary. Shot at each creative’s own workspace, handheld and close in, imperfect angles, a&nbsp;mix of grain and digital.</p>
+<p>The three films ran across Budweiser Magnum’s channels.</p>
     </div>
   </div>
   <div class="grid">
@@ -879,6 +889,7 @@ header .menu a + a { margin-left: 16px; }
     <div class="copy">
       <p>VegNonVeg is India’s foremost sneaker and streetwear retailer. The brief was a&nbsp;letterform of its own, drawn with the irreverence of the brands on its shelves rather than the neutrality of a&nbsp;shop.</p>
       <p>The type was then put where type usually isn’t. Screen printed across the store’s tote bags, and stitched into the denim upholstery of the sofas inside the store.</p>
+<p>Four years on, it’s still on the tote bags and in the store.</p>
     </div>
   </div>
   <div class="grid">
@@ -905,6 +916,7 @@ header .menu a + a { margin-left: 16px; }
     <div class="copy">
       <p>Fae Beauty is one of India’s fastest-growing beauty startups, and one of the most talked about. The name stands for free and equal beauty.</p>
       <p>The work was graphics and motion for the Brash campaign, and a&nbsp;motion piece introducing the three colour variants of Glaws&nbsp;Gloss. Both took their cues from video games, which turned the usual run of product information into something worth watching.</p>
+<p>The graphics ran through Fae’s launches for Brash and Glaws&nbsp;Gloss.</p>
     </div>
   </div>
   <div class="grid">
