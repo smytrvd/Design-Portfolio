@@ -48,7 +48,7 @@
   --fs: 15.6px;
   --lh: 1.25;
   --pad: 16px;
-  --rowcols: 0.77fr 1.66fr 5.23fr 1.40fr 0.89fr 14px;
+  --rowcols: minmax(0,0.77fr) minmax(0,1.66fr) minmax(0,5.23fr) minmax(0,1.40fr) minmax(0,0.89fr) 14px;
   --rowgap: 28px;
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -298,7 +298,7 @@ header .menu a + a { margin-left: 16px; }
 }
 /* iPad (≤1023) */
 @media (max-width: 1023px) {
-  :root { --fs: 11px; --rowcols: 32px 150px 1fr 110px 40px; --rowgap: 14px; }
+  :root { --fs: 11px; --rowcols: 32px 150px minmax(0,1fr) 110px 40px; --rowgap: 14px; }
   .row .arrow { display: none; }
   .pmeta {
     grid-template-columns: 1.2fr 1fr 0.5fr;
