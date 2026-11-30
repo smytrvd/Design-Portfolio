@@ -149,7 +149,7 @@ header .menu a + a { margin-left: 16px; }
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding-bottom: 6em;
+  padding-bottom: 4em;
 }
 .filters {
   font-family: var(--mono);
@@ -285,20 +285,29 @@ header .menu a + a { margin-left: 16px; }
   font-family: var(--mono);
 }
 
-/* desktop only (>1280): index type a further 10% */
-@media (min-width: 1281px) {
+/* desktop only (>1800): index type a further 10% */
+@media (min-width: 1801px) {
   #v-index { font-size: calc(var(--fs) * 1.1); }
   #v-index .row { padding-block: 20.16px; }
   #v-index .row .desc { max-width: 110ch; }
 }
-/* responsive — laptop (≤1280) */
-@media (max-width: 1280px) {
-  :root { --fs: 12px; --rowgap: 18px; }
+/* responsive — laptop (≤1800) */
+@media (max-width: 1800px) {
+  :root {
+    --fs: 12px;
+    --rowgap: 18px;
+    --rowcols: minmax(0,0.77fr) minmax(0,1.66fr) minmax(0,5.45fr) minmax(0,1.40fr) minmax(0,0.67fr) 14px;
+  }
+}
+/* laptop band only: taller rows, descriptions on one line */
+@media (min-width: 1024px) and (max-width: 1800px) {
+  #v-index .row { padding-block: 16px; }
+  #v-index .row .desc { max-width: 110ch; }
   .pmeta, .sect { grid-template-columns: 1fr 1.4fr 0.5fr 2.6fr; gap: 18px; }
 }
 /* iPad (≤1023) */
 @media (max-width: 1023px) {
-  :root { --fs: 11px; --rowcols: 32px 150px minmax(0,1fr) 110px 40px; --rowgap: 14px; }
+  :root { --fs: 11px; --rowcols: 64px 150px minmax(0,1fr) 110px 40px; --rowgap: 14px; }
   .row .arrow { display: none; }
   .pmeta {
     grid-template-columns: 1.2fr 1fr 0.5fr;
